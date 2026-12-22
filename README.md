@@ -4,6 +4,10 @@ A configurable Codex setup where GPT-6 Astra is the root/orchestrator and review
 
 The installer asks which Codex plan you are on. Pro installs the Astra root described above. Plus installs a variant where the root is GPT-5.6 Luna at max reasoning, which keeps orchestrated sessions within the Plus rate-limit windows. Subagent roles are identical on both plans, including the reviewer, which stays on GPT-6 Astra so the final review is always done by a different model than the one that wrote the code.
 
+For parallel work in Codex Cloud, see the [practical guide in Polish](guides/praca-w-codex-cloud.md).
+It covers independent GPT-6 Luna chats, branch ownership, authentication,
+and review. The installer does not create Cloud tasks or change Cloud settings.
+
 ## Layout
 
 ```text
@@ -26,6 +30,7 @@ The installer asks which Codex plan you are on. Pro installs the Astra root desc
 │   ├── complex-repo-work.md
 │   ├── routine-coding.md
 │   ├── full-orchestration.md
+│   ├── praca-w-codex-cloud.md
 │   ├── plus-plan.md
 │   └── token-usage.md
 ├── reports/

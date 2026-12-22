@@ -6,6 +6,8 @@
 
 W [zakończonym pomiarze](10-limit-maszyn-cloud.md) 64 środowiska działały jednocześnie przez 83,735 s. **W przejrzanych warunkach nie znaleźliśmy liczbowego limitu równoczesnych maszyn ani gwarancji takiego przydziału.** Samo przyjęcie poleceń przez usługę nie przesądza o zgodności sposobu ich użycia z umową.
 
+**Instrukcja praktyczna.** [Jak zlecać niezależne zadania w Codex Cloud](../../guides/praca-w-codex-cloud.md) opisuje wybór modelu, dostęp do repozytorium, podział plików i odbiór zmian na GitHubie.
+
 ## Które dokumenty mają znaczenie
 
 - [Warunki użytkowania w Europie](https://openai.com/pl-PL/policies/eu-terms-of-use/) z 16 stycznia 2026 r. obejmują indywidualne korzystanie z usług m.in. przez mieszkańców EOG. [Warunki szczegółowe](https://openai.com/pl-PL/policies/eu-terms-of-use/#dodatkowe-warunki-dotyczace-konkretnych-uslug) włączają m.in. zasady użytkowania i warunki usług. Dla osób mieszkających poza EOG, Szwajcarią i Wielką Brytanią istnieje [odrębna wersja](https://openai.com/policies/row-terms-of-use/).

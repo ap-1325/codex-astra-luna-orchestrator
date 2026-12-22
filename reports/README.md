@@ -2,6 +2,8 @@
 
 Tutaj zapisujemy wyniki dotyczące Astra Luna Orchestrator i Codex Cloud. Każdy raport opisuje stan z dnia badania. Wersje klienta, dostępne modele i zasady rozliczeń mogą się zmienić.
 
+**Do pracy nad projektem** skorzystaj z [instrukcji dla Codex Cloud i GPT-6 Luna](../guides/praca-w-codex-cloud.md). Zawiera gotowe polecenia do planowania, realizacji i przeglądu zmian.
+
 ## 22 grudnia 2026
 
 | Opracowanie | Najważniejszy wniosek |
