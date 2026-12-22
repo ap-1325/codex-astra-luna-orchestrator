@@ -71,6 +71,8 @@ Pierwsze podejście do większej próby przerwał brak połączenia z komputerem
 
 ### Decyzja dla projektu
 
+[Kolejny test na jednej maszynie](07-jeden-agent-i-wiele-rdzeni-cloud.md) pokazuje, jak pojedynczy agent wykorzystał niemal cały przydział CPU i dlaczego lokalna konfiguracja klienta nie określa liczby agentów w zadaniu Cloud.
+
 - W tej rozmowie rozdzielamy pracę pomiędzy maksymalnie 3 aktywnych subagentów.
 - Do niezależnych zadań przez `codex exec --cloud` planujemy jednego wykonawcę na wątek. W [próbie delegowania](05-limit-agentow.md) agent w osobnym zadaniu zgłosił brak narzędzia do tworzenia subagentów. Nie ma podstaw do mnożenia liczby maszyn przez 4.
 - Przy wysyłaniu z własnego komputera zaczynamy od 4 klientów. Jeżeli potrzeba więcej niezależnych zadań, zwiększamy liczbę stopniowo, obserwując CPU klienta i dostępny limit konta. W pomiarze potwierdziliśmy 9 równoległych zadań. Nie wyznaczamy na tej podstawie stałego limitu w konfiguracji.
