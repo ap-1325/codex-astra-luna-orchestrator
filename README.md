@@ -8,6 +8,11 @@ For parallel work in Codex Cloud, see the [practical guide in Polish](guides/pra
 It covers independent GPT-6 Luna chats, branch ownership, authentication,
 and review. The installer does not create Cloud tasks or change Cloud settings.
 
+The [single-coordinator guide in Polish](guides/koordynator-cloud-cli.md)
+shows how one GPT-6 Luna chat can dispatch a bounded set of Cloud tasks
+through Codex CLI. It includes a prompt, a branch handoff procedure, and
+conditions for running multiple clients in parallel.
+
 ## Layout
 
 ```text
@@ -31,6 +36,7 @@ and review. The installer does not create Cloud tasks or change Cloud settings.
 │   ├── routine-coding.md
 │   ├── full-orchestration.md
 │   ├── praca-w-codex-cloud.md
+│   ├── koordynator-cloud-cli.md
 │   ├── plus-plan.md
 │   └── token-usage.md
 ├── reports/

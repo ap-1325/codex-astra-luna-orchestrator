@@ -2,6 +2,8 @@
 
 **Instrukcja dla jednej osoby korzystającej z ChatGPT i GitHuba** · 22 grudnia 2026 r.
 
+Jeśli chcesz przekazać jeden cel i zlecić koordynatorowi samodzielne uruchamianie kolejnych zadań, skorzystaj z [instrukcji dla koordynatora GPT-6 Luna i Codex CLI](koordynator-cloud-cli.md). Poniżej opisujemy ręczne otwieranie niezależnych rozmów.
+
 **Jedno niezależne zadanie, jedna rozmowa Cloud, jedna gałąź do przeglądu.** Pracę planujesz z GPT-6 Luna. Otwierasz tylko te zadania, które mają już cel, zakres plików i warunek odbioru. Na GitHubie przeglądasz wyniki i decydujesz o scaleniu.
 
 Przy małej poprawce wystarczy jedna rozmowa. Gdy pracę warto podzielić, pierwsza rozmowa służy do koordynacji. Niezależne zadania mogą działać w tym samym czasie, nawet po uśpieniu Twojego komputera. Przydziałem maszyn zajmuje się [Codex Cloud](https://learn.chatgpt.com/docs/cloud).

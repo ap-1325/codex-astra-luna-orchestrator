@@ -8,6 +8,8 @@ W [zakończonym pomiarze](10-limit-maszyn-cloud.md) 64 środowiska działały je
 
 **Instrukcja praktyczna.** [Jak zlecać niezależne zadania w Codex Cloud](../../guides/praca-w-codex-cloud.md) opisuje wybór modelu, dostęp do repozytorium, podział plików i odbiór zmian na GitHubie.
 
+**Zlecanie przez koordynatora.** [Analiza klienta CLI](12-koordynator-cloud-cli.md) i [gotowy wzór polecenia](../../guides/koordynator-cloud-cli.md) przedstawiają sposób obsługi zamkniętej kolejki zadań w jednej rozmowie GPT-6 Luna.
+
 ## Które dokumenty mają znaczenie
 
 - [Warunki użytkowania w Europie](https://openai.com/pl-PL/policies/eu-terms-of-use/) z 16 stycznia 2026 r. obejmują indywidualne korzystanie z usług m.in. przez mieszkańców EOG. [Warunki szczegółowe](https://openai.com/pl-PL/policies/eu-terms-of-use/#dodatkowe-warunki-dotyczace-konkretnych-uslug) włączają m.in. zasady użytkowania i warunki usług. Dla osób mieszkających poza EOG, Szwajcarią i Wielką Brytanią istnieje [odrębna wersja](https://openai.com/policies/row-terms-of-use/).
