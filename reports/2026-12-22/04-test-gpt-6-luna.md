@@ -83,6 +83,8 @@ W badanej wersji klienta dostępne były odpowiedzi agentów bez zdarzeń wykona
 
 ## Zakres wniosku
 
+W [dalszym badaniu](06-maszyny-codex-cloud.md) zwiększyliśmy liczbę niezależnych wątków i dodaliśmy pomiar parametrów środowiska każdego zadania.
+
 Klient potwierdził ukończenie dwóch odrębnych zadań Cloud. Czasy zwrócone przez agentów wskazują na równoległe wykonywanie poleceń, ale brakuje niezależnego pomiaru z obu terminali. Sprawdzono tylko dwa lekkie zadania. Nie mierzono przepustowości dużych kompilacji, maksymalnej liczby maszyn, automatycznego skalowania ani pracy po rozłączeniu. Limit subagentów jednej sesji pozostał bez zmian.
 
 Nie użyto osobnego klucza API. Liczniki tokenów zwrócone przez klienta miały wartość zero, więc nie da się na tej podstawie ustalić faktycznego zużycia planu. [OpenAI rozlicza pracę modeli według zasad danego konta](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).

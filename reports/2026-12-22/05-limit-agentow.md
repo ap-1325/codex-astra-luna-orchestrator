@@ -6,6 +6,8 @@
 
 ## Decyzja dla orchestratora
 
+W [kolejnej próbie kilku zadań Cloud](06-maszyny-codex-cloud.md) sprawdziliśmy liczbę jednocześnie otwartych wątków i zasoby poszczególnych środowisk. Poniższe wyniki dotyczą limitu wewnątrz jednej sesji.
+
 - **W tej rozmowie Cloud przydzielamy do 3 równoczesnych podzadań.** Dalsze zadania czekają na wolne miejsce. Koordynator zajmuje czwarte.
 - **W projekcie zostawiamy domyślną wartość 4 dla lokalnych subagentów.** Przy niezależnych zadaniach można użyć 10. Ustawienie 16 sprawdziliśmy dla lekkiej pracy z plikami. Nie mierzyliśmy na nim dużych kompilacji, czasu przeglądu kodu ani jakości odpowiedzi.
 - **Dla osobnego zadania z `codex exec --cloud` planujemy początkowo jednego wykonawcę.** W badanym wątku delegowanie było niedostępne według dwóch odpowiedzi modelu. Zanim pomnożymy liczbę maszyn przez liczbę agentów, trzeba potwierdzić dostępność delegowania w danym rodzaju sesji.

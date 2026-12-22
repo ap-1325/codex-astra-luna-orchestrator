@@ -1,0 +1,122 @@
+{
+  "date_utc": "2026-12-22",
+  "timestamps": {
+    "events_ms": "Client monotonic time relative to batch launch",
+    "probe": "Guest UTC reported in the agent reply, not independently captured terminal output"
+  },
+  "method": "One Cloud task per client. CPU = quota / period. Overlap = max(0, earliest end minus latest start). Boot tags were counted within each batch and removed.",
+  "observed_in_current_chat": {
+    "os": "Debian GNU/Linux 13",
+    "arch": "x86_64",
+    "hypervisor_reported": "KVM",
+    "cpu_label_reported": "AMD EPYC 9V74",
+    "cpu_max": "400000 100000",
+    "cpu_count": 5,
+    "memory_max_bytes": 17179869184,
+    "filesystem_bytes": 33770192896,
+    "filesystem": "overlay",
+    "nvidia_or_render_node_visible": false
+  },
+  "batches": [
+    {
+      "requested_model": "gpt-6-luna",
+      "client": "codex-cli 0.179.0",
+      "client_wall_s": 60.601,
+      "client_cpu_s": 0.459,
+      "distinct_threads": 4,
+      "distinct_boot_tags": 4,
+      "turn_overlap_s": 28.2259,
+      "probe_overlap_s": 20.054,
+      "jobs": [
+        {
+          "label": "A",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 1.7,
+            "thread.started": 23294.8,
+            "turn.started": 24642.6,
+            "turn.completed": 57876.5,
+            "finish": 57915.4
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:03:05.353Z",
+            "end_utc": "2026-12-22T09:03:30.353Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          }
+        },
+        {
+          "label": "B",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 3.5,
+            "thread.started": 21828.4,
+            "turn.started": 23264.4,
+            "turn.completed": 56576.6,
+            "finish": 56618
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:03:03.822Z",
+            "end_utc": "2026-12-22T09:03:28.823Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          }
+        },
+        {
+          "label": "C",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 3.9,
+            "thread.started": 19714.6,
+            "turn.started": 20735.7,
+            "turn.completed": 54595.8,
+            "finish": 54889.9
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:03:02.012Z",
+            "end_utc": "2026-12-22T09:03:27.013Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          }
+        },
+        {
+          "label": "D",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 4.2,
+            "thread.started": 25203,
+            "turn.started": 26369.9,
+            "turn.completed": 60553.2,
+            "finish": 60594.5
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:03:06.959Z",
+            "end_utc": "2026-12-22T09:03:31.960Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          }
+        }
+      ]
+    }
+  ]
+}
