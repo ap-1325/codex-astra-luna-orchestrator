@@ -1,0 +1,24 @@
+# Raporty z badań i testów
+
+Tutaj zapisujemy wyniki dotyczące Astra Luna Orchestrator i Codex Cloud. Każdy raport opisuje stan z dnia badania. Wersje klienta, dostępne modele i zasady rozliczeń mogą się zmienić.
+
+## 22 grudnia 2026
+
+| Opracowanie | Najważniejszy wniosek |
+| --- | --- |
+| [Środowisko, GitHub i limity subagentów](2026-12-22/01-srodowisko-i-limity.md) | W badanej rozmowie działał koordynator i maksymalnie trzech subagentów jednocześnie. Konfiguracja CLI inaczej liczy wątki. |
+| [Audyt Astra Luna Orchestrator](2026-12-22/02-audyt-orchestratora.md) | Oba warianty instalatora przeszły próby w systemie Linux. Orchestrator rozdziela pracę w sesji i nie tworzy maszyn. |
+| [Codex Cloud, uwierzytelnianie i warunki korzystania](2026-12-22/03-codex-cloud-i-zasady.md) | Dwa zadania udało się zlecić z klienta zalogowanego przez ChatGPT. Sam komunikat o zalogowaniu nie gwarantuje dostępu do Cloud. |
+| [Próba równoległości dwóch zadań GPT-6 Luna](2026-12-22/04-test-gpt-6-luna.md) | Czasy podane przez agentów pokrywały się przez 15,114 s. Dwa lokalne procesy CLI zużyły łącznie 0,092 s CPU. |
+
+[Skrypt do powtórzenia próby Cloud](2026-12-22/test-codex-cloud-luna.py) uruchamia zadania dopiero z opcją `--run`. [Instrukcja i zakres pomiarów](2026-12-22/04-test-gpt-6-luna.md#jak-powtórzyć-próbę) wyjaśniają, które wyniki wymagają osobnego monitora.
+
+## Jak dodawać kolejne raporty
+
+1. Po istotnym badaniu lub teście zapisz po polsku osobny plik w `reports/RRRR-MM-DD/`. Użyj daty badania, kolejnego numeru i krótkiej nazwy bez spacji. Zacznij od [szablonu](SZABLON.md).
+2. Podaj pytanie, wersję programu lub commit, warunki próby i odpowiedź. Oddziel pomiary od informacji z dokumentacji i od zaleceń. Zachowaj też nieudane próby, jeśli pomagają rozpoznać problem.
+3. Przed dodaniem plików do Git usuń dane kont, identyfikatory wątków i urządzeń, ich skróty, nazwy prywatnych repozytoriów, ścieżki użytkowników, poświadczenia i surowe logi. Sprawdź również załączniki oraz przykłady poleceń.
+4. Dodaj link i najważniejszy wynik do indeksu, z najnowszą datą u góry. Sprawdź obliczenia oraz odsyłacze. Zapisz raport i wpis w indeksie w tym samym commicie.
+5. Jeśli kolejny pomiar zmienia wniosek, połącz raporty odsyłaczami. Zachowaj pierwotny wynik i opisz, co się zmieniło.
+
+Archiwum jest publiczne. Raporty, szablon i skrypt pozostają w repozytorium źródłowym instalatora.

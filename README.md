@@ -28,6 +28,10 @@ The installer asks which Codex plan you are on. Pro installs the Astra root desc
 │   ├── full-orchestration.md
 │   ├── plus-plan.md
 │   └── token-usage.md
+├── reports/
+│   ├── README.md          (report index in Polish)
+│   ├── SZABLON.md         (report template)
+│   └── YYYY-MM-DD/        (dated findings and supporting files)
 ├── scripts/
 │   └── token_usage.py
 ├── AGENTS.md
@@ -152,6 +156,13 @@ See `guides/` for copy-paste model presets and the Astra + Luna topology. The
 guides are intentionally separate from the installers so you can review and
 adapt settings for your Codex version without changing a global config
 automatically.
+
+## Research and test reports
+
+The [report archive in Polish](reports/README.md) covers the installer, agent
+limits, Codex Cloud and measured client load. Each report records the versions,
+evidence and limitations of the investigation. The installers leave the archive
+in this repository.
 
 ## Personal/global setup
 
