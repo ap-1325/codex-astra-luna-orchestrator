@@ -4,6 +4,8 @@
 
 **W badanej rozmowie dostępne były cztery miejsca na aktywnych agentów łącznie z koordynatorem.** Można więc było prowadzić trzy podzadania jednocześnie. W plikach konfiguracyjnych instalatora liczba `4` ma inne znaczenie.
 
+**Późniejsza weryfikacja z tego samego dnia.** [Test granicy współbieżności](05-limit-agentow.md) obejmuje dwie odmowy przy próbie dołączenia czwartego subagenta, ponowne wykorzystanie miejsca i oddzielne pomiary w lokalnym CLI.
+
 ## Gdzie wykonuje się praca
 
 Polecenia powłoki w badanej rozmowie wykonywały się w środowisku Codex Cloud z Debianem 13. Limit CPU odpowiadał 4 vCPU, limit pamięci wynosił 16 GiB, a system plików przestrzeni roboczej miał 32 GiB. Były dostępne m.in. Bash, Git, Python, Node.js i klient Dockera. Parametry można sprawdzić w Linuksie poleceniami odczytu.

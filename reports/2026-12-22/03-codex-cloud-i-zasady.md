@@ -4,6 +4,8 @@
 
 **Dwa niezależne zadania udało się uruchomić w Codex Cloud bez wynajmowania serwera u innego dostawcy.** Klient wysłał dwa zlecenia. Codex odpowiadał za środowiska wykonawcze. Nie wykazaliśmy automatycznego tworzenia nowych maszyn po zapełnieniu miejsc dla subagentów.
 
+**Dalszy test.** W [osobnej próbie delegowania](05-limit-agentow.md) zadanie z `codex exec --cloud` zgłosiło brak narzędzia do uruchamiania subagentów. Planując liczbę wykonawców, sprawdź dostępność narzędzia w danym rodzaju sesji.
+
 ## Gdzie wykonywana jest praca
 
 | Sposób pracy | Gdzie trafiają polecenia i pliki | Praktyczne znaczenie |

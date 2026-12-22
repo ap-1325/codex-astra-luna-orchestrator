@@ -10,8 +10,11 @@ Tutaj zapisujemy wyniki dotyczące Astra Luna Orchestrator i Codex Cloud. Każdy
 | [Audyt Astra Luna Orchestrator](2026-12-22/02-audyt-orchestratora.md) | Oba warianty instalatora przeszły próby w systemie Linux. Orchestrator rozdziela pracę w sesji i nie tworzy maszyn. |
 | [Codex Cloud, uwierzytelnianie i warunki korzystania](2026-12-22/03-codex-cloud-i-zasady.md) | Dwa zadania udało się zlecić z klienta zalogowanego przez ChatGPT. Sam komunikat o zalogowaniu nie gwarantuje dostępu do Cloud. |
 | [Próba równoległości dwóch zadań GPT-6 Luna](2026-12-22/04-test-gpt-6-luna.md) | Czasy podane przez agentów pokrywały się przez 15,114 s. Dwa lokalne procesy CLI zużyły łącznie 0,092 s CPU. |
+| [Ilu agentów może działać na jednej maszynie](2026-12-22/05-limit-agentow.md) | W badanej rozmowie Cloud działał koordynator i 3 subagentów. W lokalnym CLI przy ustawieniu 16 potwierdziliśmy 17 agentów łącznie. |
 
 [Skrypt do powtórzenia próby Cloud](2026-12-22/test-codex-cloud-luna.py) uruchamia zadania dopiero z opcją `--run`. [Instrukcja i zakres pomiarów](2026-12-22/04-test-gpt-6-luna.md#jak-powtórzyć-próbę) wyjaśniają, które wyniki wymagają osobnego monitora.
+
+Do badania limitów dołączyliśmy [instrukcję](2026-12-22/limit-agentow/README.md), [pomiary z siedmiu prób](2026-12-22/limit-agentow/pomiary.json) oraz dwa skrypty do synchronizacji procesów przez [pliki](2026-12-22/limit-agentow/probe.py) lub [gniazdo UNIX](2026-12-22/limit-agentow/probe-socket.py).
 
 ## Jak dodawać kolejne raporty
 

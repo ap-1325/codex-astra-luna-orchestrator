@@ -1,0 +1,672 @@
+{
+  "date_utc": "2026-12-22",
+  "requested_worker_model": "gpt-6-luna",
+  "notes": [
+    "Times are milliseconds relative to release unless indicated otherwise.",
+    "A measurement is per short local command. In io mode it includes waiting for the group.",
+    "null means not recorded. No thread id, process id or operating system identifier is retained.",
+    "successful_spawn_events are cumulative, not necessarily simultaneous.",
+    "The expected field records the count the coordinator supplied to the file barrier. A generic spawn_tool entry is an invocation without a recorded new child. limit_reported is the detection of the error string in the event stream."
+  ],
+  "chat": {
+    "method": "SO_PEERCRED on a local UNIX socket, common monotonic clock",
+    "rounds": [
+      {
+        "id": "native-1",
+        "accepted": [
+          "A",
+          "B",
+          "C"
+        ],
+        "denied": "D",
+        "reason": "agent thread limit reached",
+        "probe": {
+          "peers": 3,
+          "distinct_local_processes": 3,
+          "ready_overlap_ms": 16719.514,
+          "work_overlap_ms": 457.335,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 1.194,
+              "end_ms": 675.044,
+              "cpu_ms": 673.166
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 0.359,
+              "end_ms": 458.529,
+              "cpu_ms": 458.046
+            },
+            "C": {
+              "label": "C",
+              "start_ms": 0.302,
+              "end_ms": 681.273,
+              "cpu_ms": 680.716
+            }
+          }
+        }
+      },
+      {
+        "id": "native-2",
+        "accepted": [
+          "A",
+          "B",
+          "D"
+        ],
+        "denied": "E",
+        "reason": "agent thread limit reached",
+        "probe": {
+          "peers": 3,
+          "distinct_local_processes": 3,
+          "ready_overlap_ms": 17996.021,
+          "work_overlap_ms": 447.713,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 7.846,
+              "end_ms": 484.147,
+              "cpu_ms": 476.294
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 8.255,
+              "end_ms": 477.175,
+              "cpu_ms": 468.583
+            },
+            "D": {
+              "label": "D",
+              "start_ms": 0.284,
+              "end_ms": 455.968,
+              "cpu_ms": 451.561
+            }
+          }
+        }
+      }
+    ]
+  },
+  "cli": {
+    "version": "0.179.0",
+    "method": "concurrent Linux file locks followed by a shared release marker and independent verification of each result",
+    "rounds": [
+      {
+        "id": "cli-4",
+        "mode": "cpu",
+        "client_exit_code": 0,
+        "turn_completed": true,
+        "cap_children": 4,
+        "successful_spawn_events": 4,
+        "distinct_thread_ids_count": null,
+        "limit_reported": true,
+        "client_wall_s": 21.668,
+        "client_cpu_s": null,
+        "client_rss_peak_mib": null,
+        "client_rss_sample_count": null,
+        "probe": {
+          "peers": 4,
+          "held_locks": 4,
+          "expected": 4,
+          "ready_overlap_ms": 1096.675,
+          "work_overlap_ms": 300.48,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 18.269,
+              "end_ms": 329.766,
+              "cpu_ms": 302.946
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 17.927,
+              "end_ms": 346.972,
+              "cpu_ms": 301.747
+            },
+            "C": {
+              "label": "C",
+              "start_ms": 14.42,
+              "end_ms": 349.086,
+              "cpu_ms": 295.324
+            },
+            "D": {
+              "label": "D",
+              "start_ms": 14.602,
+              "end_ms": 318.748,
+              "cpu_ms": 286.117
+            }
+          }
+        },
+        "accepted_children_before_release": 4
+      },
+      {
+        "id": "cli-10-first",
+        "mode": "cpu",
+        "client_exit_code": 0,
+        "turn_completed": null,
+        "cap_children": 10,
+        "successful_spawn_events": 11,
+        "distinct_thread_ids_count": 11,
+        "limit_reported": false,
+        "client_wall_s": 132.507,
+        "client_cpu_s": 23.325,
+        "client_rss_peak_mib": 1029.46,
+        "client_rss_sample_count": 423,
+        "probe": {
+          "peers": 10,
+          "held_locks": 10,
+          "expected": 11,
+          "ready_overlap_ms": 39530.712,
+          "work_overlap_ms": 190.608,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 194.42,
+              "end_ms": 606.963,
+              "cpu_ms": 312.772
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 117.757,
+              "end_ms": 453.585,
+              "cpu_ms": 327.739
+            },
+            "C": {
+              "label": "C",
+              "start_ms": 120.568,
+              "end_ms": 461.568,
+              "cpu_ms": 310.312
+            },
+            "D": {
+              "label": "D",
+              "start_ms": 116.175,
+              "end_ms": 385.729,
+              "cpu_ms": 267.945
+            },
+            "E": {
+              "label": "E",
+              "start_ms": 195.121,
+              "end_ms": 550.877,
+              "cpu_ms": 324.305
+            },
+            "F": {
+              "label": "F",
+              "start_ms": 118.246,
+              "end_ms": 400.186,
+              "cpu_ms": 280.71
+            },
+            "G": {
+              "label": "G",
+              "start_ms": 116.142,
+              "end_ms": 470.513,
+              "cpu_ms": 330.6
+            },
+            "H": {
+              "label": "H",
+              "start_ms": 120.541,
+              "end_ms": 445.856,
+              "cpu_ms": 314.705
+            },
+            "J": {
+              "label": "J",
+              "start_ms": 116.142,
+              "end_ms": 464.407,
+              "cpu_ms": 313.317
+            },
+            "K": {
+              "label": "K",
+              "start_ms": 120.942,
+              "end_ms": 423.085,
+              "cpu_ms": 294.295
+            }
+          }
+        },
+        "subagent_activity_before_last_spawn": true
+      },
+      {
+        "id": "cli-10-repeat",
+        "mode": "cpu",
+        "client_exit_code": 0,
+        "turn_completed": true,
+        "cap_children": 10,
+        "successful_spawn_events": 10,
+        "distinct_thread_ids_count": 10,
+        "limit_reported": true,
+        "client_wall_s": 44.827,
+        "client_cpu_s": 19.987,
+        "client_rss_peak_mib": 1313.93,
+        "client_rss_sample_count": 142,
+        "probe": {
+          "peers": 10,
+          "held_locks": 10,
+          "expected": 10,
+          "ready_overlap_ms": 2782.834,
+          "work_overlap_ms": 396.51,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 19.374,
+              "end_ms": 533.517,
+              "cpu_ms": 324.871
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 24.074,
+              "end_ms": 426.656,
+              "cpu_ms": 332.522
+            },
+            "C": {
+              "label": "C",
+              "start_ms": 1.092,
+              "end_ms": 420.584,
+              "cpu_ms": 335.583
+            },
+            "D": {
+              "label": "D",
+              "start_ms": 16.081,
+              "end_ms": 661.971,
+              "cpu_ms": 328.502
+            },
+            "E": {
+              "label": "E",
+              "start_ms": 4.193,
+              "end_ms": 514.257,
+              "cpu_ms": 333.624
+            },
+            "F": {
+              "label": "F",
+              "start_ms": 20.065,
+              "end_ms": 621.045,
+              "cpu_ms": 331.485
+            },
+            "G": {
+              "label": "G",
+              "start_ms": 19.646,
+              "end_ms": 465.182,
+              "cpu_ms": 335.372
+            },
+            "H": {
+              "label": "H",
+              "start_ms": 20.077,
+              "end_ms": 692.244,
+              "cpu_ms": 325.299
+            },
+            "J": {
+              "label": "J",
+              "start_ms": 19.23,
+              "end_ms": 474.276,
+              "cpu_ms": 340.011
+            },
+            "K": {
+              "label": "K",
+              "start_ms": 1.779,
+              "end_ms": 558.358,
+              "cpu_ms": 328.086
+            }
+          }
+        },
+        "event_order": [
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn_tool",
+          "release",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed"
+        ]
+      },
+      {
+        "id": "cli-16-first",
+        "mode": "io",
+        "client_exit_code": 1,
+        "turn_completed": false,
+        "cap_children": 16,
+        "successful_spawn_events": 16,
+        "distinct_thread_ids_count": 16,
+        "limit_reported": false,
+        "client_wall_s": 230.645,
+        "client_cpu_s": 34.613,
+        "client_rss_peak_mib": 1704.99,
+        "client_rss_sample_count": 727,
+        "probe": {
+          "peers": 16,
+          "held_locks": 16,
+          "expected": 17,
+          "io_mode": true,
+          "ready_overlap_ms": 38500.145,
+          "work_overlap_ms": 22.214,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 2.932,
+              "end_ms": 46.067,
+              "cpu_ms": 2.506
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 20.232,
+              "end_ms": 42.446,
+              "cpu_ms": 2.041
+            },
+            "C": {
+              "label": "C",
+              "start_ms": 19.639,
+              "end_ms": 42.858,
+              "cpu_ms": 3.03
+            },
+            "D": {
+              "label": "D",
+              "start_ms": 2.321,
+              "end_ms": 45.639,
+              "cpu_ms": 2.874
+            },
+            "E": {
+              "label": "E",
+              "start_ms": 2.963,
+              "end_ms": 50.05,
+              "cpu_ms": 3.363
+            },
+            "F": {
+              "label": "F",
+              "start_ms": 19.771,
+              "end_ms": 43.056,
+              "cpu_ms": 3.028
+            },
+            "G": {
+              "label": "G",
+              "start_ms": 3.265,
+              "end_ms": 48.023,
+              "cpu_ms": 3.283
+            },
+            "H": {
+              "label": "H",
+              "start_ms": 19.792,
+              "end_ms": 43.031,
+              "cpu_ms": 3.003
+            },
+            "J": {
+              "label": "J",
+              "start_ms": 2.904,
+              "end_ms": 45.443,
+              "cpu_ms": 2.335
+            },
+            "K": {
+              "label": "K",
+              "start_ms": 19.887,
+              "end_ms": 43.001,
+              "cpu_ms": 3.069
+            },
+            "L": {
+              "label": "L",
+              "start_ms": 19.64,
+              "end_ms": 42.762,
+              "cpu_ms": 3.019
+            },
+            "M": {
+              "label": "M",
+              "start_ms": 1.732,
+              "end_ms": 45.111,
+              "cpu_ms": 2.751
+            },
+            "N": {
+              "label": "N",
+              "start_ms": 2.029,
+              "end_ms": 46.097,
+              "cpu_ms": 2.332
+            },
+            "P": {
+              "label": "P",
+              "start_ms": 19.757,
+              "end_ms": 43.409,
+              "cpu_ms": 3.21
+            },
+            "Q": {
+              "label": "Q",
+              "start_ms": 6.262,
+              "end_ms": 48.756,
+              "cpu_ms": 2.211
+            },
+            "R": {
+              "label": "R",
+              "start_ms": 19.763,
+              "end_ms": 43.224,
+              "cpu_ms": 3.243
+            }
+          }
+        },
+        "event_order": [
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "release",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "timeout_s": 230
+      },
+      {
+        "id": "cli-16-repeat",
+        "mode": "io",
+        "client_exit_code": 0,
+        "turn_completed": true,
+        "cap_children": 16,
+        "successful_spawn_events": 16,
+        "distinct_thread_ids_count": 16,
+        "limit_reported": true,
+        "client_wall_s": 65.611,
+        "client_cpu_s": 27.384,
+        "client_rss_peak_mib": 1923.6,
+        "client_rss_sample_count": 206,
+        "probe": {
+          "peers": 16,
+          "held_locks": 16,
+          "expected": 16,
+          "io_mode": true,
+          "ready_overlap_ms": 2839.345,
+          "work_overlap_ms": 26.302,
+          "tasks": {
+            "A": {
+              "label": "A",
+              "start_ms": 17.34,
+              "end_ms": 62.867,
+              "cpu_ms": 3.606
+            },
+            "B": {
+              "label": "B",
+              "start_ms": 30.185,
+              "end_ms": 74.107,
+              "cpu_ms": 3.691
+            },
+            "C": {
+              "label": "C",
+              "start_ms": 13.482,
+              "end_ms": 79.301,
+              "cpu_ms": 3.214
+            },
+            "D": {
+              "label": "D",
+              "start_ms": 31.592,
+              "end_ms": 80.807,
+              "cpu_ms": 3.163
+            },
+            "E": {
+              "label": "E",
+              "start_ms": 16.704,
+              "end_ms": 59.758,
+              "cpu_ms": 2.85
+            },
+            "F": {
+              "label": "F",
+              "start_ms": 29.087,
+              "end_ms": 72.771,
+              "cpu_ms": 3.462
+            },
+            "G": {
+              "label": "G",
+              "start_ms": 31.402,
+              "end_ms": 76.95,
+              "cpu_ms": 3.089
+            },
+            "H": {
+              "label": "H",
+              "start_ms": 16.53,
+              "end_ms": 62.324,
+              "cpu_ms": 3.476
+            },
+            "J": {
+              "label": "J",
+              "start_ms": 33.456,
+              "end_ms": 77.194,
+              "cpu_ms": 3.502
+            },
+            "K": {
+              "label": "K",
+              "start_ms": 18.444,
+              "end_ms": 62.302,
+              "cpu_ms": 3.21
+            },
+            "L": {
+              "label": "L",
+              "start_ms": 23.964,
+              "end_ms": 68.362,
+              "cpu_ms": 3.447
+            },
+            "M": {
+              "label": "M",
+              "start_ms": 22.381,
+              "end_ms": 66.707,
+              "cpu_ms": 3.669
+            },
+            "N": {
+              "label": "N",
+              "start_ms": 29.895,
+              "end_ms": 74.341,
+              "cpu_ms": 3.444
+            },
+            "P": {
+              "label": "P",
+              "start_ms": 29.411,
+              "end_ms": 75.375,
+              "cpu_ms": 3.487
+            },
+            "Q": {
+              "label": "Q",
+              "start_ms": 25.747,
+              "end_ms": 72.324,
+              "cpu_ms": 3.416
+            },
+            "R": {
+              "label": "R",
+              "start_ms": 15.666,
+              "end_ms": 61.088,
+              "cpu_ms": 3.216
+            }
+          }
+        },
+        "event_order": [
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn",
+          "spawn_tool",
+          "release",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed"
+        ]
+      }
+    ]
+  },
+  "config_read": {
+    "versions": [
+      "0.172.0-alpha.2",
+      "0.179.0"
+    ],
+    "accepted": [
+      1,
+      3,
+      4,
+      7,
+      16,
+      32,
+      64
+    ],
+    "rejected": [
+      0
+    ],
+    "launched_model": false
+  },
+  "remote_cloud_task": {
+    "version": "0.179.0",
+    "model_checked_by_status": "GPT-6-Luna",
+    "cloud_turns": 2,
+    "unique_threads": 1,
+    "native_delegation_reported_available": false,
+    "subagents_flag_rejected_before_thread_creation": true
+  }
+}
