@@ -4,6 +4,8 @@
 
 **Potwierdziliśmy co najmniej 9 równoczesnych agentów w osobnych zadaniach Codex Cloud.** Wszystkie 10 wątków zakończyło turę. W szczycie 9 z nich pracowało w tym samym czasie. Nie ustaliliśmy górnego limitu dla konta. W [pojedynczej badanej rozmowie Cloud](05-limit-agentow.md) limit wyniósł 4 aktywnych agentów łącznie. Koordynator i trzej subagenci współdzielili zasoby jednej maszyny.
 
+**Późniejszy pomiar.** W [czterech nowych seriach](10-limit-maszyn-cloud.md) doszliśmy do 64 odrębnych maszyn jednocześnie z jednym agentem na każdej. Wynik dziewięciu maszyn poniżej dotyczy pierwotnej próby.
+
 ## Co działa na którym komputerze
 
 | Tryb | Gdzie działają polecenia, testy i kompilacje | Skąd pochodzą zasoby |

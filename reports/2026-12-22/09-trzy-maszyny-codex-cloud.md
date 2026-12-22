@@ -14,6 +14,8 @@ Można rozdzielić niezależne prace na trzy zespoły. Każdy ma koordynatora A 
 
 Nie ustaliliśmy maksymalnej liczby maszyn ani stałego limitu agentów na maszynę. Nie ma podstaw, żeby przemnożyć wynik przez liczbę wątków z [wcześniejszej próby dziewięciu równoczesnych zadań](06-maszyny-codex-cloud.md).
 
+**Kolejny pomiar.** W [teście 64 maszyn](10-limit-maszyn-cloud.md) na każdej działał jeden agent. Nie sprawdzaliśmy 64 zespołów po czterech agentów.
+
 ## Uruchomienie i weryfikacja
 
 Maszyna zlecająca w OpenAI Cloud obsługiwała klienta, zbierała odpowiedzi i sprawdzała wyniki. Nie wliczamy jej do trzech maszyn testowych. Nie korzystaliśmy z serwera użytkownika. Osobny profil CLI zachował zalogowanie po wznowieniu zadania. [Stan maszyny i ważność logowania](03-codex-cloud-i-zasady.md#czy-po-wznowieniu-trzeba-ponownie-zalogować-cli) opisaliśmy oddzielnie.

@@ -13,7 +13,7 @@ Również pojedynczy agent może zlecić pracę wielu procesom. W próbie na tej
 | Pytanie | Potwierdzony wynik |
 | --- | --- |
 | Ilu agentów działało w jednej badanej rozmowie Cloud? | [Koordynator i 3 subagentów](05-limit-agentow.md). Dwukrotnie sprawdziliśmy odmowę utworzenia kolejnego subagenta. Wszyscy korzystali z tego samego środowiska. |
-| Ilu wykonawców działało w oddzielnych zadaniach Cloud? | [9 równocześnie w próbie 10 wątków](06-maszyny-codex-cloud.md). W jednym z wcześniejszych wątków agent dwa razy zgłosił brak narzędzia delegowania. Nie sprawdziliśmy dostępności tego narzędzia we wszystkich zadaniach. |
+| Ilu wykonawców działało w oddzielnych zadaniach Cloud? | [9 równocześnie w próbie 10 wątków](06-maszyny-codex-cloud.md). Później potwierdziliśmy [64 równoczesne maszyny z jednym agentem na każdej](10-limit-maszyn-cloud.md). W jednym z wcześniejszych wątków agent dwa razy zgłosił brak narzędzia delegowania. Nie sprawdziliśmy dostępności tego narzędzia we wszystkich zadaniach. |
 | Czy można wymusić więcej miejsc przez ustawienia własnego klienta? | W sprawdzonej wersji CLI lokalne ustawienie liczby subagentów nie jest przesyłane jako parametr rozpoczęcia zadania Cloud. |
 | Czy liczba vCPU wskazuje limit subagentów? | vCPU opisują czas procesora dostępny dla programów. Liczbę agentów ograniczają narzędzia i zasady danej sesji. |
 

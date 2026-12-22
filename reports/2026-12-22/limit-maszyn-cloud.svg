@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1086" viewBox="0 0 1440 1086" role="img" aria-labelledby="name explanation">
+<title id="name">Równoczesna praca w Codex Cloud na 64 maszynach</title>
+<desc id="explanation">Pomiary na 64 maszynach pokrywały się przez 83,735 s. Linie pokazują liczbę jednoczesnych pomiarów i otwartych tur klienta. Poniżej są wyniki kolejnych prób. Jedna Luna na maszynę, bez subagentów.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="1440.00" height="1086.00" rx="0" fill="white"/>
+<text x="54.00" y="48.00" font-size="18" fill="#465F71" font-weight="700" text-anchor="start">CODEX CLOUD     /     GPT-6 LUNA     /     22.12.2026</text>
+<text x="54.00" y="115.00" font-size="47" fill="#12293B" font-weight="700" text-anchor="start">64 maszyny działały jednocześnie</text>
+<text x="54.00" y="162.00" font-size="24" fill="#465F71" font-weight="400" text-anchor="start">Po jednym agencie na maszynę. Maszyna zlecająca pozostaje poza pomiarem.</text>
+<path d="M54.00 190.00 L1386.00 190.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="54.00" y="236.00" font-size="26" fill="#12293B" font-weight="700" text-anchor="start">Próba z 64 wątkami</text>
+<path d="M690.00 228.00 L734.00 228.00" stroke="#006951" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<text x="748.00" y="235.00" font-size="19" fill="#006951" font-weight="700" text-anchor="start">Pomiary na maszynach</text>
+<path d="M1040.00 228.00 L1084.00 228.00" stroke="#506EA0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="1097.00" y="235.00" font-size="19" fill="#506EA0" font-weight="700" text-anchor="start">Tury z pomiarem</text>
+<rect x="608.82" y="284.00" width="478.81" height="268.00" rx="0" fill="#D6F1E8"/>
+<path d="M112.00 552.00 L1370.00 552.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="559.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">0</text>
+<path d="M112.00 514.71 L1370.00 514.71" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="521.71" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">10</text>
+<path d="M112.00 477.43 L1370.00 477.43" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="484.43" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">20</text>
+<path d="M112.00 440.14 L1370.00 440.14" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="447.14" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">30</text>
+<path d="M112.00 402.86 L1370.00 402.86" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="409.86" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">40</text>
+<path d="M112.00 365.57 L1370.00 365.57" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="372.57" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">50</text>
+<path d="M112.00 328.29 L1370.00 328.29" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="335.29" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">60</text>
+<path d="M112.00 291.00 L1370.00 291.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="93.00" y="298.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">70</text>
+<path d="M112.00 552.00 L112.00 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="112.00" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">0</text>
+<path d="M226.36 552.00 L226.36 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="226.36" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">20</text>
+<path d="M340.73 552.00 L340.73 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="340.73" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">40</text>
+<path d="M455.09 552.00 L455.09 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="455.09" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">60</text>
+<path d="M569.45 552.00 L569.45 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="569.45" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">80</text>
+<path d="M683.82 552.00 L683.82 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="683.82" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">100</text>
+<path d="M798.18 552.00 L798.18 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="798.18" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">120</text>
+<path d="M912.55 552.00 L912.55 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="912.55" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">140</text>
+<path d="M1026.91 552.00 L1026.91 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="1026.91" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">160</text>
+<path d="M1141.27 552.00 L1141.27 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="1141.27" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">180</text>
+<path d="M1255.64 552.00 L1255.64 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="1255.64" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">200</text>
+<path d="M1370.00 552.00 L1370.00 559.00" stroke="#465F71" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="1370.00" y="585.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="middle">220</text>
+<path d="M112 552 H261.33 V548.27 H279.96 V544.54 H280.22 V540.81 H283.22 V537.09 H283.60 V533.36 H289.22 V529.63 H294.99 V525.90 H297.15 V522.17 H301.38 V518.44 H301.86 V514.71 H304.33 V510.99 H306.97 V507.26 H311.63 V503.53 H314.48 V499.80 H317.81 V496.07 H317.81 V492.34 H323.49 V488.61 H325.20 V484.89 H327.20 V481.16 H331.56 V477.43 H334.84 V473.70 H339.65 V469.97 H346.46 V466.24 H347.86 V462.51 H352.47 V458.79 H359.58 V455.06 H359.96 V451.33 H360.27 V447.60 H365.41 V443.87 H368.52 V440.14 H373.45 V436.41 H379.69 V432.69 H380.99 V428.96 H385.22 V425.23 H386.40 V421.50 H387.11 V417.77 H389.03 V414.04 H390.49 V410.31 H394.34 V406.59 H399.73 V402.86 H407.51 V399.13 H413.32 V395.40 H423.52 V391.67 H428.48 V387.94 H434.82 V384.21 H441.72 V380.49 H448.29 V376.76 H455.53 V373.03 H461.90 V369.30 H471.31 V365.57 H477.27 V361.84 H483.70 V358.11 H488.68 V354.39 H496.78 V350.66 H503.90 V346.93 H511.02 V343.20 H517.11 V339.47 H518.97 V335.74 H524.48 V332.01 H531.79 V328.29 H539.31 V324.56 H546.45 V320.83 H551.26 V317.10 H579.29 V313.37 H1102.22 V317.10 H1107.54 V320.83 H1116.35 V324.56 H1119.07 V328.29 H1120.47 V332.01 H1123.35 V335.74 H1127.08 V339.47 H1130.65 V343.20 H1134.43 V346.93 H1135.75 V350.66 H1137.88 V354.39 H1138.44 V358.11 H1141.21 V361.84 H1146.39 V365.57 H1156.76 V369.30 H1161.63 V373.03 H1162.43 V376.76 H1164.03 V380.49 H1165.67 V384.21 H1167.97 V387.94 H1168.16 V391.67 H1177.52 V395.40 H1181.08 V399.13 H1182.54 V402.86 H1192.98 V406.59 H1195.22 V410.31 H1196.30 V414.04 H1204.42 V417.77 H1206.65 V421.50 H1207.95 V425.23 H1209.75 V428.96 H1211.13 V432.69 H1212.03 V436.41 H1213.83 V440.14 H1217.79 V443.87 H1219.58 V447.60 H1224.86 V451.33 H1227.55 V455.06 H1228.06 V458.79 H1229.22 V462.51 H1239.49 V466.24 H1240.40 V469.97 H1243.49 V473.70 H1247.15 V477.43 H1254.45 V481.16 H1265.62 V484.89 H1274.54 V488.61 H1279.14 V492.34 H1280.15 V496.07 H1290.92 V499.80 H1304.08 V503.53 H1310.15 V507.26 H1320.09 V510.99 H1332.85 V514.71 H1332.96 V518.44 H1334.58 V522.17 H1346.38 V525.90 H1348.64 V529.63 H1358.21 V533.36 H1359.40 V537.09 H1361.57 V540.81 H1363.11 V544.54 H1363.32 V548.27 H1368.33 V552.00" stroke="#506EA0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M112 552 H315.68 V548.27 H319.64 V544.54 H328.90 V540.81 H330.46 V537.09 H332.73 V533.36 H335.56 V529.63 H338.57 V525.90 H343.03 V522.17 H345.54 V518.44 H346.44 V514.71 H349.50 V510.99 H349.78 V507.26 H354.24 V503.53 H358.28 V499.80 H366.53 V496.07 H372.05 V492.34 H374.26 V488.61 H377.65 V484.89 H377.97 V481.16 H381.18 V477.43 H389.26 V473.70 H393.10 V469.97 H393.61 V466.24 H394.11 V462.51 H404.83 V458.79 H407.25 V455.06 H415.54 V451.33 H417.58 V447.60 H418.43 V443.87 H420.69 V440.14 H422.33 V436.41 H423.86 V432.69 H425.79 V428.96 H425.85 V425.23 H430.12 V421.50 H437.32 V417.77 H437.57 V414.04 H440.27 V410.31 H442.49 V406.59 H451.32 V402.86 H452.04 V399.13 H452.46 V395.40 H457.15 V391.67 H464.00 V387.94 H477.89 V384.21 H486.65 V380.49 H490.57 V376.76 H492.20 V373.03 H501.93 V369.30 H515.59 V365.57 H517.30 V361.84 H523.37 V358.11 H527.44 V354.39 H544.04 V350.66 H544.69 V346.93 H544.87 V343.20 H554.48 V339.47 H561.96 V335.74 H570.72 V332.01 H572.41 V328.29 H574.59 V324.56 H577.43 V320.83 H577.53 V317.10 H608.82 V313.37 H1087.63 V317.10 H1091.58 V320.83 H1100.84 V324.56 H1102.39 V328.29 H1104.68 V332.01 H1107.51 V335.74 H1110.51 V339.47 H1114.97 V343.20 H1117.48 V346.93 H1118.39 V350.66 H1121.45 V354.39 H1121.72 V358.11 H1126.19 V361.84 H1130.22 V365.57 H1138.47 V369.30 H1143.99 V373.03 H1146.20 V376.76 H1149.60 V380.49 H1149.92 V384.21 H1152.03 V387.94 H1153.13 V391.67 H1161.20 V395.40 H1165.05 V399.13 H1165.55 V402.86 H1166.05 V406.59 H1176.78 V410.31 H1179.20 V414.04 H1187.49 V417.77 H1189.53 V421.50 H1190.37 V425.23 H1192.64 V428.96 H1194.27 V432.69 H1195.81 V436.41 H1197.74 V440.14 H1197.80 V443.87 H1202.07 V447.60 H1209.26 V451.33 H1209.52 V455.06 H1212.21 V458.79 H1214.58 V462.51 H1223.26 V466.24 H1223.97 V469.97 H1224.40 V473.70 H1229.10 V477.43 H1235.95 V481.16 H1249.84 V484.89 H1258.59 V488.61 H1262.51 V492.34 H1264.14 V496.07 H1273.87 V499.80 H1287.54 V503.53 H1289.24 V507.26 H1295.31 V510.99 H1299.38 V514.71 H1315.97 V518.44 H1316.63 V522.17 H1316.81 V525.90 H1326.43 V529.63 H1333.91 V533.36 H1342.67 V537.09 H1344.35 V540.81 H1346.53 V544.54 H1349.37 V548.27 H1349.47 V552.00" stroke="#006951" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M608.82 313.37 L1087.63 313.37" stroke="#004C42" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="848.22" y="272.00" font-size="20" fill="#004C42" font-weight="700" text-anchor="middle">64 maszyny  ·  83,735 s</text>
+<text x="1370.00" y="621.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="end">Sekundy od rozpoczęcia próby</text>
+<text x="54.00" y="660.00" font-size="23" fill="#006951" font-weight="700" text-anchor="start">Wspólny czas pomiarów</text>
+<text x="415.00" y="660.00" font-size="23" fill="#12293B" font-weight="700" text-anchor="start">10:57:34,141 – 10:58:57,876 UTC</text>
+<text x="54.00" y="697.00" font-size="20" fill="#465F71" font-weight="400" text-anchor="start">Pomiar obejmuje oczekiwanie. Po poprawce w jednym wątku na wykresie uwzględniono tylko turę z wynikiem.</text>
+<rect x="54.00" y="734.00" width="1332.00" height="54.00" rx="5" fill="#F0F5F7"/>
+<text x="74.00" y="769.00" font-size="19" fill="#465F71" font-weight="700" text-anchor="start">Wątki</text>
+<text x="460.00" y="769.00" font-size="19" fill="#465F71" font-weight="700" text-anchor="end">Wznowione</text>
+<text x="736.00" y="769.00" font-size="19" fill="#465F71" font-weight="700" text-anchor="end">Pomiary</text>
+<text x="1008.00" y="769.00" font-size="19" fill="#465F71" font-weight="700" text-anchor="end">Jednocześnie</text>
+<text x="1360.00" y="769.00" font-size="19" fill="#465F71" font-weight="700" text-anchor="end">Wspólny czas</text>
+<text x="74.00" y="822.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="start">12</text>
+<text x="460.00" y="822.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">0</text>
+<text x="736.00" y="822.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">12 / 12</text>
+<text x="1008.00" y="822.00" font-size="21" fill="#006951" font-weight="700" text-anchor="end">12</text>
+<text x="1360.00" y="822.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">29,862 s</text>
+<path d="M54.00 840.00 L1386.00 840.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="74.00" y="874.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="start">24</text>
+<text x="460.00" y="874.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">12</text>
+<text x="736.00" y="874.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">24 / 24</text>
+<text x="1008.00" y="874.00" font-size="21" fill="#006951" font-weight="700" text-anchor="end">24</text>
+<text x="1360.00" y="874.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">59,327 s</text>
+<path d="M54.00 892.00 L1386.00 892.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="74.00" y="926.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="start">40</text>
+<text x="460.00" y="926.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">24</text>
+<text x="736.00" y="926.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">40 / 40</text>
+<text x="1008.00" y="926.00" font-size="21" fill="#006951" font-weight="700" text-anchor="end">40</text>
+<text x="1360.00" y="926.00" font-size="21" fill="#12293B" font-weight="400" text-anchor="end">66,055 s</text>
+<path d="M54.00 944.00 L1386.00 944.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<rect x="54.00" y="944.00" width="1332.00" height="52.00" rx="0" fill="#E6F5EE"/>
+<text x="74.00" y="978.00" font-size="21" fill="#12293B" font-weight="700" text-anchor="start">64</text>
+<text x="460.00" y="978.00" font-size="21" fill="#12293B" font-weight="700" text-anchor="end">40</text>
+<text x="736.00" y="978.00" font-size="21" fill="#12293B" font-weight="700" text-anchor="end">64 / 64</text>
+<text x="1008.00" y="978.00" font-size="21" fill="#006951" font-weight="700" text-anchor="end">64</text>
+<text x="1360.00" y="978.00" font-size="21" fill="#12293B" font-weight="700" text-anchor="end">83,735 s</text>
+<path d="M54.00 996.00 L1386.00 996.00" stroke="#D4E1E9" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="54.00" y="1051.00" font-size="18" fill="#465F71" font-weight="400" text-anchor="start">Codex CLI 0.179.0 i czasy z odpowiedzi agentów. Założono zgodność zegarów UTC. Górna granica pozostaje nieznana.</text>
+</g>
+</svg>

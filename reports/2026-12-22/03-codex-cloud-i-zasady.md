@@ -63,6 +63,8 @@ Przy błędzie uwierzytelnienia sprawdź konto w oficjalnym kliencie i dostęp d
 
 To podsumowanie techniczne warunków dostępnych w dniu badania. Ocenę konkretnego wdrożenia trzeba odnieść do obowiązującej umowy i zasad organizacji.
 
+**Nowsza analiza.** [Warunki OpenAI po próbie 64 maszyn](11-warunki-codex-cloud.md) omawiają oddzielnie używanie trybu skryptowego, programowy odczyt wyników, ograniczenia profilu CLI oraz warunki dla kont indywidualnych i organizacji.
+
 ## Zalecenie dla większej liczby zadań
 
 Zacznij od dwóch niezależnych zleceń, bo taki zakres sprawdzono. Przydziel osobne gałęzie lub zakresy plików, ustal budżet, sprawdzaj zakończenie każdego zlecenia i wstrzymaj kolejkę po odmowie dostępu lub osiągnięciu limitu. Integrację wyników powierz jednemu koordynatorowi. To propozycja organizacji pracy. Badana wersja [Astra Luna Orchestrator](02-audyt-orchestratora.md) nie implementuje takiej kolejki.
