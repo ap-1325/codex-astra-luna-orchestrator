@@ -4,7 +4,7 @@
     "events_ms": "Client monotonic time relative to batch launch",
     "probe": "Guest UTC reported in the agent reply, not independently captured terminal output"
   },
-  "method": "One Cloud task per client. CPU = quota / period. Overlap = max(0, earliest end minus latest start). Boot tags were counted within each batch and removed.",
+  "method": "One Cloud task per client. CPU = quota / period. Full-batch overlap = max(0, earliest end minus latest start). Missing probe yields null for full-batch probe overlap. Peak overlap comes from the largest simultaneous group, using half-open intervals. Boot tags were counted within each batch and removed. Client CPU is summed child CPU time for the CLI processes, including accounted descendants, over the whole client run. The separate history review happened after this measurement.",
   "observed_in_current_chat": {
     "os": "Debian GNU/Linux 13",
     "arch": "x86_64",
@@ -116,7 +116,310 @@
             "nvidia_or_render_node_visible": false
           }
         }
-      ]
+      ],
+      "concurrency": {
+        "max_open_turns": 4,
+        "overlap_at_max_open_turns_s": 28.2259,
+        "max_overlapping_probes": 4,
+        "overlap_at_max_probes_s": 20.054,
+        "jobs_at_both_peaks": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "client_average_cores": 0.007574
+    },
+    {
+      "requested_model": "gpt-6-luna",
+      "client": "codex-cli 0.179.0",
+      "client_wall_s": 257.224,
+      "client_cpu_s": 585.916,
+      "distinct_threads": 10,
+      "distinct_boot_tags": 9,
+      "turn_overlap_s": 0,
+      "probe_overlap_s": null,
+      "jobs": [
+        {
+          "label": "A",
+          "kind": "resumed",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 2.4,
+            "thread.started": 165390.6,
+            "turn.started": 166413.6,
+            "turn.completed": 219349.7,
+            "finish": 219362.5
+          },
+          "measurement_source": "reply",
+          "original_thread_matched": true,
+          "probe": {
+            "start_utc": "2026-12-22T09:21:16.656Z",
+            "end_utc": "2026-12-22T09:22:01.657Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "B",
+          "kind": "resumed",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 4.4,
+            "thread.started": 164143.5,
+            "turn.started": 164959.7,
+            "turn.completed": 218464.4,
+            "finish": 218473.5
+          },
+          "measurement_source": "reply",
+          "original_thread_matched": true,
+          "probe": {
+            "start_utc": "2026-12-22T09:21:15.623Z",
+            "end_utc": "2026-12-22T09:22:00.624Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "C",
+          "kind": "resumed",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 6.3,
+            "thread.started": 164152.4,
+            "turn.started": 164959.7,
+            "turn.completed": 218528.6,
+            "finish": 218540.6
+          },
+          "measurement_source": "reply",
+          "original_thread_matched": true,
+          "probe": {
+            "start_utc": "2026-12-22T09:21:15.841Z",
+            "end_utc": "2026-12-22T09:22:00.842Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "D",
+          "kind": "resumed",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 7.1,
+            "thread.started": 164319.3,
+            "turn.started": 165249.5,
+            "turn.completed": 219789.1,
+            "finish": 219802.3
+          },
+          "measurement_source": "reply",
+          "original_thread_matched": true,
+          "probe": {
+            "start_utc": "2026-12-22T09:21:16.907Z",
+            "end_utc": "2026-12-22T09:22:01.908Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "E",
+          "kind": "resumed",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 8.1,
+            "thread.started": 165390.7,
+            "turn.started": 166322.3,
+            "turn.completed": 225061.8,
+            "finish": 225073.4
+          },
+          "measurement_source": "reply",
+          "original_thread_matched": true,
+          "probe": {
+            "start_utc": "2026-12-22T09:21:21.527Z",
+            "end_utc": "2026-12-22T09:22:06.528Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "F",
+          "kind": "resumed",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 12.3,
+            "thread.started": 165746.3,
+            "turn.started": 166739.1,
+            "turn.completed": 221042.8,
+            "finish": 221051.9
+          },
+          "measurement_source": "reply",
+          "original_thread_matched": true,
+          "probe": {
+            "start_utc": "2026-12-22T09:21:18.311Z",
+            "end_utc": "2026-12-22T09:22:03.313Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "G",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 12.6,
+            "thread.started": 183080.7,
+            "turn.started": 184689.2,
+            "turn.completed": 187994.8,
+            "finish": 188028.7
+          },
+          "measurement_source": null,
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": null,
+            "unavailable_after_print": true
+          }
+        },
+        {
+          "label": "H",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 13,
+            "thread.started": 196563.4,
+            "turn.started": 197821.9,
+            "turn.completed": 257209.1,
+            "finish": 257217.4
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:21:49.333Z",
+            "end_utc": "2026-12-22T09:22:34.336Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "I",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 13.7,
+            "thread.started": 182236.2,
+            "turn.started": 183757.1,
+            "turn.completed": 236917.3,
+            "finish": 236932.2
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:21:34.449Z",
+            "end_utc": "2026-12-22T09:22:19.450Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        },
+        {
+          "label": "J",
+          "kind": "new",
+          "exit_code": 0,
+          "events_ms": {
+            "start": 14.6,
+            "thread.started": 188629.9,
+            "turn.started": 190160.9,
+            "turn.completed": 243897,
+            "finish": 243903.8
+          },
+          "measurement_source": "reply",
+          "probe": {
+            "start_utc": "2026-12-22T09:21:41.309Z",
+            "end_utc": "2026-12-22T09:22:26.309Z",
+            "cpu_max": "400000 100000",
+            "memory_max_bytes": 17179869184,
+            "filesystem_bytes": 33770192896,
+            "cpu_count": 5,
+            "nvidia_or_render_node_visible": false
+          },
+          "history_review": {
+            "displayed_model": "gpt-6-luna",
+            "start_timestamp_found": true
+          }
+        }
+      ],
+      "concurrency": {
+        "max_open_turns": 9,
+        "overlap_at_max_open_turns_s": 20.6425,
+        "max_overlapping_probes": 9,
+        "overlap_at_max_probes_s": 11.291,
+        "jobs_at_both_peaks": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "H",
+          "I",
+          "J"
+        ]
+      },
+      "client_average_cores": 2.277843,
+      "observation": "G completed before H started. One assistant message arrived without a valid measurement. No complete ten-way overlap.",
+      "g_to_h_gap_s": 9.8271
     }
   ]
 }

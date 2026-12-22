@@ -2,7 +2,7 @@
 
 **22 grudnia 2026** · Codex CLI 0.179.0 · GPT-6 Luna · Logowanie przez ChatGPT
 
-**Na badanym koncie potwierdziliśmy co najmniej cztery równoległe zadania w Codex Cloud.** W ramach jednej badanej rozmowy koordynator i trzy Luny współdzielili zasoby jednej maszyny. Każdy z tych subagentów korzystał z tego samego limitu CPU i RAM.
+**Potwierdziliśmy co najmniej 9 równoczesnych agentów w osobnych zadaniach Codex Cloud.** Wszystkie 10 wątków zakończyło turę. W szczycie 9 z nich pracowało w tym samym czasie. Nie ustaliliśmy górnego limitu dla konta. W [pojedynczej badanej rozmowie Cloud](05-limit-agentow.md) limit wyniósł 4 aktywnych agentów łącznie. Koordynator i trzej subagenci współdzielili zasoby jednej maszyny.
 
 ## Co działa na którym komputerze
 
@@ -37,23 +37,44 @@ Każdy klient dostał osobny pusty katalog i jedną instrukcję odczytu. Nowe w�
 
 1. Po stronie klienta zmierzyliśmy jednym zegarem monotonicznym momenty odebrania zdarzeń `turn.started` i `turn.completed`. Ich część wspólna opisuje czas równocześnie otwartych tur.
 2. Każdy agent miał wykonać w terminalu Cloud jedno polecenie odczytujące zegar UTC, limity CPU i RAM, pojemność systemu plików oraz obecność urządzeń GPU. Z identyfikatora rozruchu i wspólnej losowej wartości danej próby powstawał skrót. Zachowujemy tylko liczbę różnych skrótów.
-3. Dla przedziałów podanych przez agentów od najwcześniejszego końca odjęliśmy najpóźniejszy początek. Porównanie zakłada zgodność zegarów środowisk.
+3. Po uporządkowaniu początków i końców policzyliśmy, ile przedziałów pokrywało się w każdej chwili. Dla największej grupy od najwcześniejszego końca odjęliśmy najpóźniejszy początek. Zrobiliśmy to osobno dla tur i dla odczytów w terminalach. Porównanie czasów z terminali zakłada zgodność zegarów środowisk.
 
 [Wersja 0.179.0 klienta Cloud](https://github.com/openai/codex/blob/rust-v0.179.0/codex-rs/app-server-client/src/cloud_backend/events.rs#L156-L186) pomija surowe zdarzenia poleceń. Czasy odebrane przez klienta i liczba wątków są bezpośrednimi obserwacjami. Parametry i czasy sond pochodzą z odpowiedzi agentów. Różne odciski rozruchu wskazują na różne środowiska. Nie stanowią niezależnego pomiaru liczby hostów fizycznych.
 
 ## Wyniki
 
-| Seria | Różne wątki | Zakończone z kodem 0 | Wspólny czas tur | Wspólny czas sond | Różne odciski rozruchu |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 4 nowe | 4 | 4 | 28,226 s | 20,054 s | 4 |
+| Seria | Zakończone tury | Najwięcej tur naraz | Czas przy tej liczbie tur | Jednoczesne pomiary w terminalach | Ich wspólny czas | Różne odciski rozruchu |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4 nowe wątki | 4 z 4 | 4 | 28,226 s | 4 | 20,054 s | 4 |
+| 6 wznowionych i 4 nowe | 10 z 10 | 9 | 20,643 s | 9 | 11,291 s | 9 |
 
-Wszystkie cztery zadania w pierwszej serii zwróciły takie same wartości. Limit CPU odpowiadał 4 vCPU, limit RAM wyniósł 16 GiB, system plików miał 31,45 GiB, a skrypt nie wykrył urządzenia NVIDIA ani węzła renderowania GPU. Cztery takie środowiska dają sumarycznie limity odpowiadające **16 vCPU i 64 GiB pamięci**. Każde ma oddzielne pliki i własny limit. Jedno zadanie nie może samo wykorzystać całej tej sumy.
+**Skąd wynik 9 przy 10 wątkach?** Klient potwierdził 10 różnych wątków. Sześć identyfikatorów zgadzało się z wcześniejszymi próbami. Wątek G zakończył turę po około 3,3 s. W jego historii po poleceniu widnieje `UNAVAILABLE`. Nie otrzymaliśmy z niego ani czasu, ani parametrów maszyny. Ostatni wątek H rozpoczął turę 9,827 s po zakończeniu G. Wszystkie procesy klienta zwróciły kod 0. Nie zaobserwowaliśmy komunikatu o przekroczeniu limitu. Brakuje podstaw, aby uznać 9 za maksymalną liczbę agentów.
 
-W serii czterech nowych zadań cztery procesy klienta na komputerze wysyłającym zużyły łącznie 0,459 s CPU w czasie 60,601 s, czyli średnio około 0,76% jednego rdzenia. Pomiar dotyczy tych procesów. Nie obejmuje innych programów komputera ani CPU w chmurze.
+Dziewięć pozostałych zadań (A–F, H–J) miało wspólny czas pomiaru od 09:21:49,333 do 09:22:00,624 UTC. Każde polecenie obejmowało 45 s oczekiwania, a w pierwszej serii 25 s. Badamy możliwość prowadzenia zadań jednocześnie. Nie mierzyliśmy czasu wykonywania obliczeń modelu, wydajności kompilacji ani trwałej dostępności tych zasobów.
 
-Weryfikacja modelu opiera się na jawnym argumencie `--model gpt-6-luna`. Dodatkowe sprawdzenie przez `/status` nie zwróciło nazwy modelu dla tych czterech wątków. Dla większej próby planowaliśmy 6 wznowionych i 4 nowe wątki. Najpierw komputer z klientem był offline. Po odzyskaniu łączności minął czas oczekiwania na potwierdzenie uruchomienia zlecenia. Nie uzyskaliśmy danych pozwalających potwierdzić wykonanie 10 zadań. Błąd komunikacji z urządzeniem nie jest dowodem na osiągnięcie limitu usługi.
+**Zasoby.** Wszystkie 4 pomiary pierwszej serii i 9 z drugiej dały te same wartości. Limit CPU odpowiadał 4 vCPU, limit RAM wyniósł 16 GiB, system plików miał 31,45 GiB. Skrypt nie wykrył urządzenia NVIDIA ani węzła renderowania GPU. Limity dziewięciu środowisk sumują się do **36 vCPU i 144 GiB RAM**. Każde zadanie może korzystać tylko z własnego przydziału. To suma limitów, bez pomiaru równoczesnej pracy pod pełnym obciążeniem.
 
-**Decyzja dla projektu.** Przy niezależnych zadaniach możemy zaplanować czterech wykonawców Cloud w czterech osobnych wątkach i obserwować bieżące limity planu. W [próbie delegowania](05-limit-agentow.md) wątek z `codex exec --cloud` zgłaszał brak narzędzia do tworzenia subagentów. Nie zakładamy, że każda kolejna VM da cztery dodatkowe miejsca na agentów.
+**Weryfikacja modelu.** Przy tworzeniu zadań przekazywaliśmy `--model gpt-6-luna`. Wznowienia korzystały z modelu zapisanego w wątku. Po próbie otworzyliśmy historię wszystkich 10 wątków bez zlecania kolejnych tur. W każdym klient wyświetlił `gpt-6-luna`. Dla 9 poprawnych odczytów w historii znaleźliśmy także odpowiedni znacznik początku pomiaru. Dane o modelu pochodzą z interfejsu klienta.
+
+### Obciążenie komputera wysyłającego polecenia
+
+| Liczba klientów CLI | Czas od uruchomienia do końca serii | Łączny czas CPU klientów | Średnie użycie w przeliczeniu na rdzeń |
+| ---: | ---: | ---: | ---: |
+| 4 | 60,601 s | 0,459 s | 0,0076 |
+| 10 | 257,224 s | 585,916 s | 2,28 |
+
+Czas CPU to różnica odczytów `getrusage(RUSAGE_CHILDREN)` w procesie sterującym przed uruchomieniem klientów i po ich zakończeniu. Suma czasu CPU wielu procesów może przekroczyć czas rzeczywisty. Pomiar obejmuje lokalnych klientów i rozliczone procesy potomne, bez CPU maszyn Cloud.
+
+Różnica między próbami była duża. W większej serii pierwsze zdarzenie `thread.started` nadeszło dopiero po 164,144 s. Nie zmierzyliśmy, która operacja zużyła ten czas CPU. Próby różniły się też użyciem wznowionych wątków i stanem połączenia. Nie da się na tej podstawie przewidzieć stałego kosztu jednego klienta.
+
+Pierwsze podejście do większej próby przerwał brak połączenia z komputerem klienta. Później samo sprawdzenie logowania przekroczyło 10 s przed wysłaniem zadań. Po potwierdzeniu, że nie zlecono pracy, wydłużyliśmy czas na sprawdzenie klienta. Tabela obejmuje ukończone serie.
+
+### Decyzja dla projektu
+
+- W tej rozmowie rozdzielamy pracę pomiędzy maksymalnie 3 aktywnych subagentów.
+- Do niezależnych zadań przez `codex exec --cloud` planujemy jednego wykonawcę na wątek. W [próbie delegowania](05-limit-agentow.md) agent w osobnym zadaniu zgłosił brak narzędzia do tworzenia subagentów. Nie ma podstaw do mnożenia liczby maszyn przez 4.
+- Przy wysyłaniu z własnego komputera zaczynamy od 4 klientów. Jeżeli potrzeba więcej niezależnych zadań, zwiększamy liczbę stopniowo, obserwując CPU klienta i dostępny limit konta. W pomiarze potwierdziliśmy 9 równoległych zadań. Nie wyznaczamy na tej podstawie stałego limitu w konfiguracji.
+- Jeśli celem jest odciążenie własnego komputera, można zlecić zadania bezpośrednio w interfejsie Cloud. Według [Centrum pomocy OpenAI](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) zadania Cloud mogą kontynuować pracę po uśpieniu komputera. To nie obejmuje narzędzi wymagających połączenia z nim.
 
 ## Jak samodzielnie sprawdzić przydział
 

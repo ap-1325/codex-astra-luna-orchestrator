@@ -11,7 +11,7 @@ Tutaj zapisujemy wyniki dotyczące Astra Luna Orchestrator i Codex Cloud. Każdy
 | [Codex Cloud, uwierzytelnianie i warunki korzystania](2026-12-22/03-codex-cloud-i-zasady.md) | Dwa zadania udało się zlecić z klienta zalogowanego przez ChatGPT. Sam komunikat o zalogowaniu nie gwarantuje dostępu do Cloud. |
 | [Próba równoległości dwóch zadań GPT-6 Luna](2026-12-22/04-test-gpt-6-luna.md) | Czasy podane przez agentów pokrywały się przez 15,114 s. Dwa lokalne procesy CLI zużyły łącznie 0,092 s CPU. |
 | [Ilu agentów może działać na jednej maszynie](2026-12-22/05-limit-agentow.md) | W badanej rozmowie Cloud działał koordynator i 3 subagentów. W lokalnym CLI przy ustawieniu 16 potwierdziliśmy 17 agentów łącznie. |
-| [Maszyny w Codex Cloud i miejsce wykonania poleceń](2026-12-22/06-maszyny-codex-cloud.md) | Cztery niezależne zadania Cloud zakończyły się poprawnie. Każde zgłosiło limit 4 vCPU i 16 GiB RAM. [Dane z próby](2026-12-22/pomiary-maszyn-cloud.json). |
+| [Maszyny w Codex Cloud i miejsce wykonania poleceń](2026-12-22/06-maszyny-codex-cloud.md) | W próbie 10 wątków potwierdziliśmy 9 równoczesnych zadań Cloud, każde z limitem 4 vCPU i 16 GiB RAM. Górna granica pozostaje nieznana. [Dane z obu prób](2026-12-22/pomiary-maszyn-cloud.json). |
 
 [Skrypt do powtórzenia próby Cloud](2026-12-22/test-codex-cloud-luna.py) uruchamia zadania dopiero z opcją `--run`. [Instrukcja i zakres pomiarów](2026-12-22/04-test-gpt-6-luna.md#jak-powtórzyć-próbę) wyjaśniają, które wyniki wymagają osobnego monitora.
 
