@@ -13,6 +13,7 @@ Tutaj zapisujemy wyniki dotyczące Astra Luna Orchestrator i Codex Cloud. Każdy
 | [Ilu agentów może działać na jednej maszynie](2026-12-22/05-limit-agentow.md) | W badanej rozmowie Cloud działał koordynator i 3 subagentów. W lokalnym CLI przy ustawieniu 16 potwierdziliśmy 17 agentów łącznie. |
 | [Maszyny w Codex Cloud i miejsce wykonania poleceń](2026-12-22/06-maszyny-codex-cloud.md) | W próbie 10 wątków potwierdziliśmy 9 równoczesnych zadań Cloud, każde z limitem 4 vCPU i 16 GiB RAM. Górna granica pozostaje nieznana. [Dane z obu prób](2026-12-22/pomiary-maszyn-cloud.json). |
 | [Czy jedna maszyna Cloud obsługuje tylko jednego agenta?](2026-12-22/07-jeden-agent-i-wiele-rdzeni-cloud.md) | W jednej rozmowie potwierdziliśmy 4 agentów. W osobnej próbie jeden agent wykorzystał około 3,85 z 4 vCPU przy użyciu czterech procesów Pythona. |
+| [Cztery Luny na drugiej maszynie Codex Cloud](2026-12-22/08-cztery-luny-na-drugiej-maszynie-cloud.md) | W osobnym zadaniu Cloud koordynator i 3 subagentów wykonali dwie próby ze wspólnym czasem poleceń 19,664 s i 37,781 s. [Pomiary](2026-12-22/pomiary-4-luna-cloud.json). |
 
 [Skrypt do powtórzenia próby Cloud](2026-12-22/test-codex-cloud-luna.py) uruchamia zadania dopiero z opcją `--run`. [Instrukcja i zakres pomiarów](2026-12-22/04-test-gpt-6-luna.md#jak-powtórzyć-próbę) wyjaśniają, które wyniki wymagają osobnego monitora.
 

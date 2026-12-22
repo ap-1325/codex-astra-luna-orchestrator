@@ -1,0 +1,128 @@
+{
+  "date_utc": "2026-12-22",
+  "client": "codex-cli 0.179.0",
+  "mode": "exec --cloud",
+  "new_cloud_tasks": 1,
+  "distinct_parent_threads": 1,
+  "successful_cli_turns": 5,
+  "coordinator_model_requested": "gpt-6-luna",
+  "coordinator_model_from_status": [
+    "gpt-6-luna",
+    "gpt-6-luna"
+  ],
+  "matching_start_markers_in_cli_history": [
+    4,
+    4
+  ],
+  "child_model_requested": "gpt-6-luna",
+  "child_model_evidence": "Coordinator reported three explicit launch arguments. No independent per-child model labels in CLI.",
+  "cloud_telemetry": "Agent replies. CLI subagent picker showed Main only, including during the resumed turn.",
+  "target": {
+    "cpu_max": "400000 100000",
+    "memory_max_bytes": 17179869184,
+    "different_boot_from_dispatcher": true,
+    "distinct_boot_tags_across_runs": 1,
+    "distinct_process_tags_across_runs": 8
+  },
+  "timing": "Monotonic nanoseconds relative to the earliest start in each run, including deliberate waiting. CPU time is per process.",
+  "rounds": [
+    {
+      "round": 1,
+      "sleep_seconds": 35,
+      "new_children_reported": 3,
+      "reused_children_reported": 0,
+      "completed_children_reported": 3,
+      "child_states_reported": null,
+      "distinct_boot_tags": 1,
+      "distinct_process_tags": 4,
+      "overlap_ns": 19663523356,
+      "rows": [
+        {
+          "label": "A",
+          "start_ns": 14734167391,
+          "end_ns": 49835043137,
+          "cpu_ns": 100766922,
+          "value": 604695360
+        },
+        {
+          "label": "B",
+          "start_ns": 0,
+          "end_ns": 35095115423,
+          "cpu_ns": 95006825,
+          "value": 604697322
+        },
+        {
+          "label": "C",
+          "start_ns": 9779487531,
+          "end_ns": 44873489269,
+          "cpu_ns": 93585539,
+          "value": 604699284
+        },
+        {
+          "label": "D",
+          "start_ns": 15431592067,
+          "end_ns": 50529256372,
+          "cpu_ns": 97584771,
+          "value": 604701246
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "sleep_seconds": 50,
+      "new_children_reported": 0,
+      "reused_children_reported": 3,
+      "completed_children_reported": 3,
+      "child_states_reported": {
+        "list_before": {
+          "B": "completed",
+          "C": "completed",
+          "D": "completed"
+        },
+        "list_during": {
+          "B": "running",
+          "C": "running",
+          "D": "running"
+        },
+        "list_after": {
+          "B": "completed",
+          "C": "completed",
+          "D": "completed"
+        }
+      },
+      "distinct_boot_tags": 1,
+      "distinct_process_tags": 4,
+      "overlap_ns": 37781157836,
+      "rows": [
+        {
+          "label": "A",
+          "start_ns": 12302337154,
+          "end_ns": 62407250740,
+          "cpu_ns": 104256641,
+          "value": 604695360
+        },
+        {
+          "label": "B",
+          "start_ns": 0,
+          "end_ns": 50083494990,
+          "cpu_ns": 83423933,
+          "value": 604697322
+        },
+        {
+          "label": "C",
+          "start_ns": 6274131714,
+          "end_ns": 56375473037,
+          "cpu_ns": 101237318,
+          "value": 604699284
+        },
+        {
+          "label": "D",
+          "start_ns": 12234411728,
+          "end_ns": 62348982751,
+          "cpu_ns": 114473969,
+          "value": 604701246
+        }
+      ]
+    }
+  ]
+}

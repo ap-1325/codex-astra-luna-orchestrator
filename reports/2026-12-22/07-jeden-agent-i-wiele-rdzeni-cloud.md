@@ -4,6 +4,8 @@
 
 **Na jednej maszynie w badanej rozmowie pracowali koordynator i trzej subagenci.** W osobnych zadaniach utworzonych przez `codex exec --cloud` potwierdziliśmy po jednym wykonawcy. Nie ustaliliśmy stałego limitu agentów przypisanego do każdej maszyny Cloud.
 
+**Późniejsze sprawdzenie.** W [nowym zadaniu na drugiej maszynie Cloud](08-cztery-luny-na-drugiej-maszynie-cloud.md) koordynator uruchomił trzech subagentów i wznowił ich w powtórce. Wynik ten uzupełnia wcześniejsze dane o osobnych zadaniach.
+
 Również pojedynczy agent może zlecić pracę wielu procesom. W próbie na tej maszynie cztery procesy Pythona wykorzystały łącznie około **3,85 z 4 vCPU**. W tym celu wystarczyło jedno polecenie w terminalu.
 
 ## Co decyduje o liczbie agentów

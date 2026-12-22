@@ -12,6 +12,8 @@ W [kolejnej próbie kilku zadań Cloud](06-maszyny-codex-cloud.md) sprawdziliśm
 - **W projekcie zostawiamy domyślną wartość 4 dla lokalnych subagentów.** Przy niezależnych zadaniach można użyć 10. Ustawienie 16 sprawdziliśmy dla lekkiej pracy z plikami. Nie mierzyliśmy na nim dużych kompilacji, czasu przeglądu kodu ani jakości odpowiedzi.
 - **Dla osobnego zadania z `codex exec --cloud` planujemy początkowo jednego wykonawcę.** W badanym wątku delegowanie było niedostępne według dwóch odpowiedzi modelu. Zanim pomnożymy liczbę maszyn przez liczbę agentów, trzeba potwierdzić dostępność delegowania w danym rodzaju sesji.
 
+**Późniejszy wynik dla osobnego zadania.** W [kolejnym wątku Cloud](08-cztery-luny-na-drugiej-maszynie-cloud.md) udało się uruchomić i ponownie wykorzystać trzech subagentów przy jednym koordynatorze. Wcześniejsza niedostępność dotyczyła konkretnej próby.
+
 ## Próby, w których osiągnięto granicę
 
 | Środowisko | Przyjęte podzadania | Razem z koordynatorem | Odmowa przy próbie dołączenia | Wspólny czas pracy sond |

@@ -6,6 +6,8 @@
 
 **Dalszy test.** W [osobnej próbie delegowania](05-limit-agentow.md) zadanie z `codex exec --cloud` zgłosiło brak narzędzia do uruchamiania subagentów. Planując liczbę wykonawców, sprawdź dostępność narzędzia w danym rodzaju sesji.
 
+**Aktualizacja.** Po osobnym zalogowaniu CLI w Cloud udało się zlecić [pracę koordynatora i trzech subagentów na drugiej maszynie Cloud](08-cztery-luny-na-drugiej-maszynie-cloud.md). Komputer użytkownika nie uczestniczył w wykonaniu tej próby.
+
 ## Gdzie wykonywana jest praca
 
 | Sposób pracy | Gdzie trafiają polecenia i pliki | Praktyczne znaczenie |
