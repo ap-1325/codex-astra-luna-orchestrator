@@ -51,9 +51,23 @@ Wszystkie cztery zadania w pierwszej serii zwróciły takie same wartości. Limi
 
 W serii czterech nowych zadań cztery procesy klienta na komputerze wysyłającym zużyły łącznie 0,459 s CPU w czasie 60,601 s, czyli średnio około 0,76% jednego rdzenia. Pomiar dotyczy tych procesów. Nie obejmuje innych programów komputera ani CPU w chmurze.
 
-Weryfikacja modelu opiera się na jawnym argumencie `--model gpt-6-luna`. Dodatkowe sprawdzenie przez `/status` nie zwróciło nazwy modelu dla tych czterech wątków. Podczas przygotowania większej próby klient wysyłający zlecenia stracił połączenie. Nie doszło do rozpoczęcia serii dziesięciu zadań. Nie jest to informacja o osiągnięciu limitu usługi.
+Weryfikacja modelu opiera się na jawnym argumencie `--model gpt-6-luna`. Dodatkowe sprawdzenie przez `/status` nie zwróciło nazwy modelu dla tych czterech wątków. Dla większej próby planowaliśmy 6 wznowionych i 4 nowe wątki. Najpierw komputer z klientem był offline. Po odzyskaniu łączności minął czas oczekiwania na potwierdzenie uruchomienia zlecenia. Nie uzyskaliśmy danych pozwalających potwierdzić wykonanie 10 zadań. Błąd komunikacji z urządzeniem nie jest dowodem na osiągnięcie limitu usługi.
 
 **Decyzja dla projektu.** Przy niezależnych zadaniach możemy zaplanować czterech wykonawców Cloud w czterech osobnych wątkach i obserwować bieżące limity planu. W [próbie delegowania](05-limit-agentow.md) wątek z `codex exec --cloud` zgłaszał brak narzędzia do tworzenia subagentów. Nie zakładamy, że każda kolejna VM da cztery dodatkowe miejsca na agentów.
+
+## Jak samodzielnie sprawdzić przydział
+
+W terminalu każdego zadania Cloud wystarczy odczytać limity. Poniższe polecenia niczego nie instalują ani nie tworzą kolejnych zadań.
+
+```sh
+cat /sys/fs/cgroup/cpu.max
+cat /sys/fs/cgroup/memory.max
+df -h /workspace
+```
+
+Dla dwóch liczb w `cpu.max` podziel pierwszą przez drugą. Na przykład `400000 / 100000 = 4`. Liczba w `memory.max` jest w bajtach. Wartość `max` oznacza brak dodatkowego ograniczenia na tym poziomie cgroup. Sama liczba procesorów online nie wystarcza do ustalenia przydziału.
+
+Aby porównać liczbę agentów z liczbą środowisk, otwórz oddzielne zadania w trybie Cloud. Zapisz wyniki osobno dla każdego zadania. Użycie modeli podlega rozliczeniom konta. Sprawdź, czy przedziały pracy zachodzą na siebie. Samo otwarcie kilku kart nie potwierdza równoczesnej pracy.
 
 ## Zasady korzystania i rozliczenia
 
