@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img" aria-labelledby="name notes">
+<title id="name">Aktywność agentów i obliczenia na trzech maszynach Cloud</title>
+<desc id="notes">Dwa oddzielne pomiary. W korekcie testów aktywność dwunastu agentów pokrywała się przez około 42 sekundy, z oczekiwaniem. W drugiej próbie CPU dziesięć poprawnych odczytów miało około 1,467 sekundy części wspólnej. M1C i M2D nie wykonały polecenia.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="1440.00" height="880.00" rx="0" fill="#FFFFFF" />
+<text x="38.00" y="42.00" text-anchor="start" font-size="17" fill="#40576A" font-weight="700">CODEX CLOUD     /     GPT-6 LUNA     /     22.12.2026</text>
+<text x="38.00" y="100.00" text-anchor="start" font-size="44" fill="#12293B" font-weight="700">12 agentów na 3 maszynach</text>
+<text x="38.00" y="140.00" text-anchor="start" font-size="21" fill="#40576A">Na każdej maszynie pracował koordynator A i trzej subagenci B, C, D. Wykresy pokazują osobne próby.</text>
+<path d="M38.00 167.00 L1400.00 167.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="175.00" y="206.00" text-anchor="start" font-size="24" fill="#006959" font-weight="700">Aktywność w trakcie korekty</text>
+<text x="175.00" y="247.00" text-anchor="start" font-size="32" fill="#006959" font-weight="700">42 s</text>
+<text x="275.00" y="245.00" text-anchor="start" font-size="20" fill="#40576A">wspólnej aktywności 12 agentów</text>
+<text x="175.00" y="278.00" text-anchor="start" font-size="18" fill="#40576A">Z oczekiwaniem na sygnał do pracy</text>
+<text x="806.00" y="206.00" text-anchor="start" font-size="24" fill="#4146A2" font-weight="700">Wykonanie obliczeń</text>
+<text x="806.00" y="247.00" text-anchor="start" font-size="32" fill="#4146A2" font-weight="700">1,467 s</text>
+<text x="958.00" y="245.00" text-anchor="start" font-size="20" fill="#40576A">wspólnego czasu 10 obliczeń</text>
+<text x="806.00" y="278.00" text-anchor="start" font-size="18" fill="#40576A">Druga próba CPU, po zakończeniu oczekiwania</text>
+<rect x="275.28" y="335.00" width="221.67" height="441.00" rx="0" fill="#D4F1EA" />
+<rect x="808.68" y="335.00" width="348.37" height="441.00" rx="0" fill="#E6E7FF" />
+<path d="M175.00 335.00 L175.00 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="175.00" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">0 s</text>
+<path d="M254.17 335.00 L254.17 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="254.17" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">15 s</text>
+<path d="M333.33 335.00 L333.33 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="333.33" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">30 s</text>
+<path d="M412.50 335.00 L412.50 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="412.50" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">45 s</text>
+<path d="M491.67 335.00 L491.67 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="491.67" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">60 s</text>
+<path d="M570.83 335.00 L570.83 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="570.83" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">75 s</text>
+<path d="M650.00 335.00 L650.00 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="650.00" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">90 s</text>
+<path d="M806.00 335.00 L806.00 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="806.00" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">0 s</text>
+<path d="M924.75 335.00 L924.75 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="924.75" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">0,5 s</text>
+<path d="M1043.50 335.00 L1043.50 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="1043.50" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">1 s</text>
+<path d="M1162.25 335.00 L1162.25 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="1162.25" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">1,5 s</text>
+<path d="M1281.00 335.00 L1281.00 776.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="1281.00" y="320.00" text-anchor="middle" font-size="16" fill="#40576A">2 s</text>
+<path d="M275.28 335.00 L275.28 776.00" stroke="#006959" stroke-width="1.5"/>
+<path d="M496.94 335.00 L496.94 776.00" stroke="#006959" stroke-width="1.5"/>
+<path d="M808.68 335.00 L808.68 776.00" stroke="#4146A2" stroke-width="1.5"/>
+<path d="M1157.05 335.00 L1157.05 776.00" stroke="#4146A2" stroke-width="1.5"/>
+<text x="39.00" y="320.00" text-anchor="start" font-size="16" fill="#40576A" font-weight="700">VM</text>
+<text x="119.00" y="320.00" text-anchor="middle" font-size="16" fill="#40576A" font-weight="700">Agent</text>
+<text x="755.00" y="320.00" text-anchor="end" font-size="16" fill="#40576A" font-weight="700">Czas</text>
+<text x="1390.00" y="320.00" text-anchor="end" font-size="16" fill="#40576A" font-weight="700">Czas</text>
+<rect x="34.00" y="341.00" width="65.00" height="125.00" rx="8" fill="#EDF3F7" />
+<text x="66.50" y="411.00" text-anchor="middle" font-size="22" fill="#12293B" font-weight="700">M1</text>
+<text x="124.00" y="359.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">A</text>
+<rect x="175.00" y="345.00" width="448.61" height="16.00" rx="4" fill="#006959" data-job="M1A"/>
+<text x="755.00" y="359.00" text-anchor="end" font-size="18" fill="#12293B">85 s</text>
+<rect x="806.90" y="345.00" width="424.80" height="16.00" rx="4" fill="#4146A2" data-cpu="M1A"/>
+<text x="1390.00" y="359.00" text-anchor="end" font-size="18" fill="#12293B">1,789 s</text>
+<text x="124.00" y="393.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">B</text>
+<rect x="222.50" y="379.00" width="290.28" height="16.00" rx="4" fill="#006959" data-job="M1B"/>
+<text x="755.00" y="393.00" text-anchor="end" font-size="18" fill="#12293B">55 s</text>
+<rect x="806.09" y="379.00" width="450.23" height="16.00" rx="4" fill="#4146A2" data-cpu="M1B"/>
+<text x="1390.00" y="393.00" text-anchor="end" font-size="18" fill="#12293B">1,896 s</text>
+<text x="124.00" y="427.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">C</text>
+<rect x="248.89" y="413.00" width="290.28" height="16.00" rx="4" fill="#006959" data-job="M1C"/>
+<text x="755.00" y="427.00" text-anchor="end" font-size="18" fill="#12293B">55 s</text>
+<text x="818.00" y="427.00" text-anchor="start" font-size="17" fill="#7C4121" font-weight="700">Terminal odrzucił polecenie</text>
+<text x="1390.00" y="427.00" text-anchor="end" font-size="18" fill="#40576A">—</text>
+<text x="124.00" y="461.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">D</text>
+<rect x="275.28" y="447.00" width="285.00" height="16.00" rx="4" fill="#006959" data-job="M1D"/>
+<text x="755.00" y="461.00" text-anchor="end" font-size="18" fill="#12293B">54 s</text>
+<rect x="806.07" y="447.00" width="357.78" height="16.00" rx="4" fill="#4146A2" data-cpu="M1D"/>
+<text x="1390.00" y="461.00" text-anchor="end" font-size="18" fill="#12293B">1,506 s</text>
+<path d="M38.00 479.00 L1400.00 479.00" stroke="#D8E3EA" stroke-width="1"/>
+<rect x="34.00" y="491.00" width="65.00" height="125.00" rx="8" fill="#EDF3F7" />
+<text x="66.50" y="561.00" text-anchor="middle" font-size="22" fill="#12293B" font-weight="700">M2</text>
+<text x="124.00" y="509.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">A</text>
+<rect x="185.56" y="495.00" width="401.11" height="16.00" rx="4" fill="#006959" data-job="M2A"/>
+<text x="755.00" y="509.00" text-anchor="end" font-size="18" fill="#12293B">76 s</text>
+<rect x="806.79" y="495.00" width="370.20" height="16.00" rx="4" fill="#4146A2" data-cpu="M2A"/>
+<text x="1390.00" y="509.00" text-anchor="end" font-size="18" fill="#12293B">1,559 s</text>
+<text x="124.00" y="543.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">B</text>
+<rect x="227.78" y="529.00" width="269.17" height="16.00" rx="4" fill="#006959" data-job="M2B"/>
+<text x="755.00" y="543.00" text-anchor="end" font-size="18" fill="#12293B">51 s</text>
+<rect x="806.09" y="529.00" width="423.22" height="16.00" rx="4" fill="#4146A2" data-cpu="M2B"/>
+<text x="1390.00" y="543.00" text-anchor="end" font-size="18" fill="#12293B">1,782 s</text>
+<text x="124.00" y="577.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">C</text>
+<rect x="254.17" y="563.00" width="263.89" height="16.00" rx="4" fill="#006959" data-job="M2C"/>
+<text x="755.00" y="577.00" text-anchor="end" font-size="18" fill="#12293B">50 s</text>
+<rect x="806.03" y="563.00" width="457.30" height="16.00" rx="4" fill="#4146A2" data-cpu="M2C"/>
+<text x="1390.00" y="577.00" text-anchor="end" font-size="18" fill="#12293B">1,925 s</text>
+<text x="124.00" y="611.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">D</text>
+<rect x="270.00" y="597.00" width="263.89" height="16.00" rx="4" fill="#006959" data-job="M2D"/>
+<text x="755.00" y="611.00" text-anchor="end" font-size="18" fill="#12293B">50 s</text>
+<text x="818.00" y="611.00" text-anchor="start" font-size="17" fill="#7C4121" font-weight="700">Terminal odrzucił polecenie</text>
+<text x="1390.00" y="611.00" text-anchor="end" font-size="18" fill="#40576A">—</text>
+<path d="M38.00 629.00 L1400.00 629.00" stroke="#D8E3EA" stroke-width="1"/>
+<rect x="34.00" y="641.00" width="65.00" height="125.00" rx="8" fill="#EDF3F7" />
+<text x="66.50" y="711.00" text-anchor="middle" font-size="22" fill="#12293B" font-weight="700">M3</text>
+<text x="124.00" y="659.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">A</text>
+<rect x="180.28" y="645.00" width="422.22" height="16.00" rx="4" fill="#006959" data-job="M3A"/>
+<text x="755.00" y="659.00" text-anchor="end" font-size="18" fill="#12293B">80 s</text>
+<rect x="806.03" y="645.00" width="374.66" height="16.00" rx="4" fill="#4146A2" data-cpu="M3A"/>
+<text x="1390.00" y="659.00" text-anchor="end" font-size="18" fill="#12293B">1,578 s</text>
+<text x="124.00" y="693.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">B</text>
+<rect x="227.78" y="679.00" width="300.83" height="16.00" rx="4" fill="#006959" data-job="M3B"/>
+<text x="755.00" y="693.00" text-anchor="end" font-size="18" fill="#12293B">57 s</text>
+<rect x="806.04" y="679.00" width="360.51" height="16.00" rx="4" fill="#4146A2" data-cpu="M3B"/>
+<text x="1390.00" y="693.00" text-anchor="end" font-size="18" fill="#12293B">1,518 s</text>
+<text x="124.00" y="727.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">C</text>
+<rect x="243.61" y="713.00" width="300.83" height="16.00" rx="4" fill="#006959" data-job="M3C"/>
+<text x="755.00" y="727.00" text-anchor="end" font-size="18" fill="#12293B">57 s</text>
+<rect x="806.05" y="713.00" width="375.76" height="16.00" rx="4" fill="#4146A2" data-cpu="M3C"/>
+<text x="1390.00" y="727.00" text-anchor="end" font-size="18" fill="#12293B">1,582 s</text>
+<text x="124.00" y="761.00" text-anchor="middle" font-size="19" fill="#12293B" font-weight="700">D</text>
+<rect x="254.17" y="747.00" width="311.39" height="16.00" rx="4" fill="#006959" data-job="M3D"/>
+<text x="755.00" y="761.00" text-anchor="end" font-size="18" fill="#12293B">59 s</text>
+<rect x="806.03" y="747.00" width="351.05" height="16.00" rx="4" fill="#4146A2" data-cpu="M3D"/>
+<text x="1390.00" y="761.00" text-anchor="end" font-size="18" fill="#12293B">1,478 s</text>
+<path d="M38.00 802.00 L1400.00 802.00" stroke="#D8E3EA" stroke-width="1"/>
+<text x="38.00" y="836.00" text-anchor="start" font-size="18" fill="#40576A">Cieniowanie oznacza wspólny czas. Lewa oś zaczyna się o 10:13:28 UTC, prawa od ustalonego startu obliczeń.</text>
+<text x="38.00" y="862.00" text-anchor="start" font-size="18" fill="#40576A">Czasy pochodzą z odpowiedzi koordynatorów. Porównanie pomiędzy maszynami zakłada zgodność ich zegarów.</text>
+</g></svg>

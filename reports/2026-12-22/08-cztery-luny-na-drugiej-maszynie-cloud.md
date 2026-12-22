@@ -11,6 +11,8 @@
 
 **Decyzja dla Astra Luna.** W badanym trybie można zlecić koordynatorowi trzy równoległe podzadania na tej samej maszynie. Przed rozdzieleniem pracy warto sprawdzić dostępność delegowania w danym wątku. W [starszej próbie](05-limit-agentow.md) inny wątek dwukrotnie zgłaszał brak narzędzia. Nowy pomiar zmienia wcześniejsze założenie o planowaniu wyłącznie jednego wykonawcy. Nie ustala maksymalnej liczby agentów na maszynę ani tego, czy wszystkie [dziewięć wcześniej badanych zadań](06-maszyny-codex-cloud.md) mogłoby pracować w takim układzie naraz.
 
+**Dalszy test.** Na [trzech kolejnych maszynach](09-trzy-maszyny-codex-cloud.md) równocześnie pracowały trzy zespoły po czterech agentów. Dostęp do terminala różnił się między uczestnikami.
+
 ## Jak rozdzieliliśmy maszyny
 
 Pierwsze środowisko OpenAI Cloud służyło do wysłania zlecenia i sprawdzenia wyników. Nie uruchomiliśmy w nim czterech badanych agentów. Nie korzystaliśmy z komputera ani serwera użytkownika.

@@ -31,6 +31,16 @@ Według [Centrum pomocy](https://help.openai.com/en/articles/11369540-using-code
 
 Zmieniły się zarówno wersja, jak i kontekst logowania. Nie przypisujemy powodzenia samej aktualizacji. Z próby nie wynika też, że działająca sesja Cloud może bez skonfigurowanego klienta zlecać kolejne zadania Cloud.
 
+## Czy po wznowieniu trzeba ponownie zalogować CLI?
+
+**W sprawdzonej sesji logowanie przetrwało wznowienie.** Po uruchomieniu maszyny zlecającej `codex login status` w osobnym profilu potwierdził zalogowanie przez ChatGPT. Ten sam profil pozwolił utworzyć [trzy nowe wątki Cloud](09-trzy-maszyny-codex-cloud.md) bez ponownego logowania. Pliki profilu pozostały na maszynie zlecającej poza repozytorium.
+
+- [Stan maszyny Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments#vm-specifications) jest domyślnie możliwy do odzyskania przez **maksymalnie 7 dni od ostatniego rozpoczęcia tury lub wznowienia zadania**. To okres odzyskiwania stanu. Nie określa ważności logowania.
+- [Istniejące zadanie](https://learn.chatgpt.com/docs/environments/cloud-environments#reuse-and-update-saved-state) kontynuuje pracę z własnymi zapisanymi plikami. Nowe zadanie ma własny stan początkowy. Nie należy zakładać, że znajdzie w nim profil utworzony w innym zadaniu.
+- [Codex CLI](https://learn.chatgpt.com/docs/auth?surface=cli#login-caching) przechowuje dane logowania i odświeża tokeny podczas używania. Po utracie profilu, wylogowaniu, cofnięciu uprawnień lub nieudanym odświeżeniu może być potrzebne kolejne logowanie. Nie ma gwarancji stałego dostępu po jednej autoryzacji.
+
+Po przerwie sprawdź stan w tym samym profilu. Przy braku dostępu użyj oficjalnej metody logowania. [Dane uwierzytelniające](https://learn.chatgpt.com/docs/auth?surface=cli#credential-storage) przechowuj prywatnie, poza kodem, raportami i współdzielonymi obrazami środowiska. Nie wysyłaj ich do maszyn wykonujących zadania ani do czatu.
+
 ## Jak sprawdzić klienta
 
 ```sh

@@ -80,6 +80,8 @@ Pierwsze podejście do większej próby przerwał brak połączenia z komputerem
 - Przy wysyłaniu z własnego komputera zaczynamy od 4 klientów. Jeżeli potrzeba więcej niezależnych zadań, zwiększamy liczbę stopniowo, obserwując CPU klienta i dostępny limit konta. W pomiarze potwierdziliśmy 9 równoległych zadań. Nie wyznaczamy na tej podstawie stałego limitu w konfiguracji.
 - Jeśli celem jest odciążenie własnego komputera, można zlecić zadania bezpośrednio w interfejsie Cloud. Według [Centrum pomocy OpenAI](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) zadania Cloud mogą kontynuować pracę po uśpieniu komputera. To nie obejmuje narzędzi wymagających połączenia z nim.
 
+W [teście trzech maszyn jednocześnie](09-trzy-maszyny-codex-cloud.md) sprawdziliśmy bezpośrednio układ 3 × 4 i osobno policzyliśmy poprawne wyniki pracy z terminalem i bez niego.
+
 ## Jak samodzielnie sprawdzić przydział
 
 W terminalu każdego zadania Cloud wystarczy odczytać limity. Poniższe polecenia niczego nie instalują ani nie tworzą kolejnych zadań.

@@ -1,0 +1,736 @@
+{
+  "date_utc": "2026-12-22",
+  "cli": "codex-cli 0.179.0",
+  "provider": "Codex Cloud",
+  "requested_model": "gpt-6-luna",
+  "parent_threads": 3,
+  "boot_tags_distinct": 3,
+  "all_boot_tags_differ_from_sender": true,
+  "subagent_model_source": "Explicit model argument reported by parent at creation. Reused the same children. Child model fields were not independently visible.",
+  "measurements_source": "Guest data and child state snapshots are relayed through coordinator replies. Parent status and client timestamps were checked from the sending CLI.",
+  "machines": [
+    {
+      "host": "M1",
+      "same_parent_each_turn": true,
+      "turns": 5,
+      "cli_model_before": "gpt-6-luna",
+      "cli_model_after": "gpt-6-luna",
+      "timestamps_matched_in_history": 10,
+      "cpu_max": "400000 100000",
+      "memory_bytes": 17179869184,
+      "filesystem_bytes": 33770192896
+    },
+    {
+      "host": "M2",
+      "same_parent_each_turn": true,
+      "turns": 5,
+      "cli_model_before": "gpt-6-luna",
+      "cli_model_after": "gpt-6-luna",
+      "timestamps_matched_in_history": 10,
+      "cpu_max": "400000 100000",
+      "memory_bytes": 17179869184,
+      "filesystem_bytes": 33770192896
+    },
+    {
+      "host": "M3",
+      "same_parent_each_turn": true,
+      "turns": 6,
+      "cli_model_before": "gpt-6-luna",
+      "cli_model_after": "gpt-6-luna",
+      "timestamps_matched_in_history": 13,
+      "cpu_max": "400000 100000",
+      "memory_bytes": 17179869184,
+      "filesystem_bytes": 33770192896
+    }
+  ],
+  "coordination": {
+    "first_turn_clock_utc": "2026-12-22T10:13:25.221Z",
+    "client_turn_windows_us": [
+      {
+        "host": "M1",
+        "start_us": 1744949,
+        "end_us": 100252781
+      },
+      {
+        "host": "M2",
+        "start_us": 1788101,
+        "end_us": 94294807
+      },
+      {
+        "host": "M3",
+        "start_us": 2201849,
+        "end_us": 97130949
+      }
+    ],
+    "reported_states": [
+      {
+        "host": "M1",
+        "observed_utc": "10:13:48",
+        "accepted": 3,
+        "children_completed": 3,
+        "registered": ["B","C","D"],
+        "before": ["completed","completed","completed"],
+        "during": ["running","running","running"],
+        "after": ["completed","completed","completed"],
+        "ready_utc": [
+          "10:13:37",
+          "10:13:42",
+          "10:13:47"
+        ]
+      },
+      {
+        "host": "M2",
+        "observed_utc": "10:13:47",
+        "accepted": 3,
+        "children_completed": 3,
+        "registered": ["B","C","D"],
+        "before": ["completed","completed","completed"],
+        "during": ["running","running","running"],
+        "after": ["completed","completed","completed"],
+        "ready_utc": [
+          "10:13:38",
+          "10:13:43",
+          "10:13:46"
+        ]
+      },
+      {
+        "host": "M3",
+        "observed_utc": "10:14:26",
+        "accepted": 3,
+        "children_completed": 3,
+        "registered": ["B","C","D"],
+        "before": ["completed","completed","completed"],
+        "during": ["running","running","running"],
+        "after": ["completed","completed","completed"],
+        "ready_utc": [
+          "10:13:38",
+          "10:13:41",
+          "10:13:43"
+        ]
+      }
+    ],
+    "common_start_utc": "10:13:47",
+    "common_end_utc": "10:14:29",
+    "common_s": 42,
+    "includes_wait_for_review": true
+  },
+  "compute_timing": "Row times are in microseconds. The scheduled calculation start is zero. Negative entered_us includes waiting. local_start_us uses the first monotonic start on each host as zero. The end offset compares UTC minus monotonic time to the preflight sample (ms precision).",
+  "compute": [
+    {
+      "round": 1,
+      "iterations": 12000000,
+      "k_multiplier": 10,
+      "addend": 47,
+      "threads": [
+        {
+          "host": "M1",
+          "coordinator_start_us": 1605283,
+          "coordinator_end_us": 130478515,
+          "spawned": 3,
+          "reused": 0,
+          "agents_completed": 3,
+          "reported_worker_states_during": {
+            "B": "running",
+            "C": "running",
+            "D": "running"
+          },
+          "reported_luna_labels": 4,
+          "complete_measurements": 2,
+          "per_host_overlap_us": 989930
+        },
+        {
+          "host": "M2",
+          "coordinator_start_us": 1706106,
+          "coordinator_end_us": 115252225,
+          "spawned": 3,
+          "reused": 0,
+          "agents_completed": 3,
+          "reported_worker_states_during": {
+            "B": "running",
+            "C": "running",
+            "D": "running"
+          },
+          "reported_luna_labels": 4,
+          "complete_measurements": 2,
+          "per_host_overlap_us": 1420766
+        },
+        {
+          "host": "M3",
+          "coordinator_start_us": 1488874,
+          "coordinator_end_us": 118124863,
+          "spawned": 3,
+          "reused": 0,
+          "agents_completed": 3,
+          "reported_worker_states_during": {
+            "B": "running",
+            "C": "running",
+            "D": "running"
+          },
+          "reported_luna_labels": 4,
+          "complete_measurements": 4,
+          "per_host_overlap_us": 1066216
+        }
+      ],
+      "valid_samples": 8,
+      "common_utc_window_us": 986371,
+      "common_adjusted_window_us": 986353,
+      "max_clock_read_gap_us": 54,
+      "cpu_sum_us": 9370987,
+      "sender_clients_cpu_s": 0.656723,
+      "sender_wall_us": 130484134,
+      "missing": {
+        "M1C": "approval required, no approval available",
+        "M1D": "incomplete timing row",
+        "M2B": "terminal timeout",
+        "M2D": "terminal rejected before execution"
+      },
+      "rows": [
+        {
+          "id": "M1A",
+          "entered_us": -66120227,
+          "start_us": 145,
+          "end_us": 1012221,
+          "duration_monotonic_us": 1012068,
+          "cpu_us": 1003442,
+          "calculated": 6047991345,
+          "boot_offset_difference_at_end_us": 520,
+          "local_start_us": 0
+        },
+        {
+          "id": "M1B",
+          "entered_us": -79448193,
+          "start_us": 145,
+          "end_us": 990084,
+          "duration_monotonic_us": 989930,
+          "cpu_us": 979898,
+          "calculated": 6047991039,
+          "boot_offset_difference_at_end_us": 521,
+          "local_start_us": 0
+        },
+        {
+          "id": "M2A",
+          "entered_us": -66029202,
+          "start_us": 1026,
+          "end_us": 1432647,
+          "duration_monotonic_us": 1431567,
+          "cpu_us": 1428703,
+          "calculated": 6047996357,
+          "boot_offset_difference_at_end_us": -32,
+          "local_start_us": 344
+        },
+        {
+          "id": "M2C",
+          "entered_us": -69883198,
+          "start_us": 677,
+          "end_us": 1421833,
+          "duration_monotonic_us": 1421110,
+          "cpu_us": 1420108,
+          "calculated": 6047997763,
+          "boot_offset_difference_at_end_us": -45,
+          "local_start_us": 0
+        },
+        {
+          "id": "M3A",
+          "entered_us": -64623559,
+          "start_us": 3713,
+          "end_us": 1225211,
+          "duration_monotonic_us": 1221489,
+          "cpu_us": 1219013,
+          "calculated": 6047999351,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 3544
+        },
+        {
+          "id": "M3B",
+          "entered_us": -79727333,
+          "start_us": 208,
+          "end_us": 1080946,
+          "duration_monotonic_us": 1080732,
+          "cpu_us": 1078301,
+          "calculated": 6047999045,
+          "boot_offset_difference_at_end_us": 557,
+          "local_start_us": 38
+        },
+        {
+          "id": "M3C",
+          "entered_us": -71593919,
+          "start_us": 169,
+          "end_us": 1069938,
+          "duration_monotonic_us": 1069760,
+          "cpu_us": 1061399,
+          "calculated": 6047998739,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 0
+        },
+        {
+          "id": "M3D",
+          "entered_us": -62977647,
+          "start_us": 3618,
+          "end_us": 1192612,
+          "duration_monotonic_us": 1188987,
+          "cpu_us": 1180123,
+          "calculated": 6047998433,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 3447
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "iterations": 16000000,
+      "k_multiplier": 50,
+      "addend": 83,
+      "threads": [
+        {
+          "host": "M1",
+          "coordinator_start_us": 1539810,
+          "coordinator_end_us": 89672783,
+          "spawned": 0,
+          "reused": 3,
+          "agents_completed": 3,
+          "reported_worker_states_during": {
+            "B": "running",
+            "C": "completed",
+            "D": "running"
+          },
+          "reported_luna_labels": 4,
+          "complete_measurements": 3,
+          "per_host_overlap_us": 1502907
+        },
+        {
+          "host": "M2",
+          "coordinator_start_us": 1382540,
+          "coordinator_end_us": 97470591,
+          "spawned": 0,
+          "reused": 3,
+          "agents_completed": 3,
+          "reported_worker_states_during": {
+            "B": "running",
+            "C": "running",
+            "D": "running"
+          },
+          "reported_luna_labels": 4,
+          "complete_measurements": 3,
+          "per_host_overlap_us": 1550790
+        },
+        {
+          "host": "M3",
+          "coordinator_start_us": 1565278,
+          "coordinator_end_us": 81566772,
+          "spawned": 0,
+          "reused": 3,
+          "agents_completed": 3,
+          "reported_worker_states_during": {
+            "B": "running",
+            "C": "running",
+            "D": "running"
+          },
+          "reported_luna_labels": 3,
+          "complete_measurements": 4,
+          "per_host_overlap_us": 1474635
+        }
+      ],
+      "valid_samples": 10,
+      "common_utc_window_us": 1474450,
+      "common_adjusted_window_us": 1466821,
+      "max_clock_read_gap_us": 10923,
+      "cpu_sum_us": 16513516,
+      "sender_clients_cpu_s": 0.493583,
+      "sender_wall_us": 97475930,
+      "missing": {
+        "M1C": "approval required, no approval available",
+        "M2D": "terminal rejected before execution"
+      },
+      "rows": [
+        {
+          "id": "M1A",
+          "entered_us": -44890241,
+          "start_us": 3779,
+          "end_us": 1792411,
+          "duration_monotonic_us": 1788569,
+          "cpu_us": 1760915,
+          "calculated": 8063997651,
+          "boot_offset_difference_at_end_us": 552,
+          "local_start_us": 3471
+        },
+        {
+          "id": "M1B",
+          "entered_us": -54453235,
+          "start_us": 386,
+          "end_us": 1896107,
+          "duration_monotonic_us": 1895488,
+          "cpu_us": 1874702,
+          "calculated": 8064000350,
+          "boot_offset_difference_at_end_us": 520,
+          "local_start_us": 280
+        },
+        {
+          "id": "M1D",
+          "entered_us": -14329756,
+          "start_us": 280,
+          "end_us": 1506717,
+          "duration_monotonic_us": 1506378,
+          "cpu_us": 1503920,
+          "calculated": 8063997676,
+          "boot_offset_difference_at_end_us": 520,
+          "local_start_us": 0
+        },
+        {
+          "id": "M2A",
+          "entered_us": -45510143,
+          "start_us": 3336,
+          "end_us": 1562082,
+          "duration_monotonic_us": 1558700,
+          "cpu_us": 1558622,
+          "calculated": 8064001431,
+          "boot_offset_difference_at_end_us": -45,
+          "local_start_us": 3206
+        },
+        {
+          "id": "M2B",
+          "entered_us": -24435806,
+          "start_us": 369,
+          "end_us": 1782348,
+          "duration_monotonic_us": 1771056,
+          "cpu_us": 1766995,
+          "calculated": 8064000094,
+          "boot_offset_difference_at_end_us": -45,
+          "local_start_us": 11116
+        },
+        {
+          "id": "M2C",
+          "entered_us": -49773393,
+          "start_us": 143,
+          "end_us": 1925617,
+          "duration_monotonic_us": 1925441,
+          "cpu_us": 1919700,
+          "calculated": 8063997748,
+          "boot_offset_difference_at_end_us": -45,
+          "local_start_us": 0
+        },
+        {
+          "id": "M3A",
+          "entered_us": -45688256,
+          "start_us": 125,
+          "end_us": 1577646,
+          "duration_monotonic_us": 1577418,
+          "cpu_us": 1575851,
+          "calculated": 8064000166,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 0
+        },
+        {
+          "id": "M3B",
+          "entered_us": -53918723,
+          "start_us": 177,
+          "end_us": 1518131,
+          "duration_monotonic_us": 1514537,
+          "cpu_us": 1504831,
+          "calculated": 8063999838,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 3366
+        },
+        {
+          "id": "M3C",
+          "entered_us": -47932471,
+          "start_us": 231,
+          "end_us": 1582382,
+          "duration_monotonic_us": 1582086,
+          "cpu_us": 1569994,
+          "calculated": 8063999510,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 68
+        },
+        {
+          "id": "M3D",
+          "entered_us": -44565606,
+          "start_us": 123,
+          "end_us": 1478229,
+          "duration_monotonic_us": 1477990,
+          "cpu_us": 1477986,
+          "calculated": 8064000191,
+          "boot_offset_difference_at_end_us": 559,
+          "local_start_us": 11
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "phase": "first_pass",
+      "submitted": 12,
+      "passed": 9,
+      "failed": ["M1A","M3C","M3D"],
+      "rows": [
+        {
+          "id": "M1A",
+          "L": 10,
+          "H": 13,
+          "cases": [[2,13],[4,18],[6,19],[8,20]],
+          "touch": [[2,13],[4,18],[6,19],[13,20]],
+          "expected": [3,0],
+          "pass": false
+        },
+        {
+          "id": "M1B",
+          "L": 12,
+          "H": 16,
+          "cases": [[4,18],[7,17],[9,16],[12,20]],
+          "touch": [[4,18],[7,17],[9,16],[16,20]],
+          "expected": [4,0],
+          "pass": true
+        },
+        {
+          "id": "M1C",
+          "L": 14,
+          "H": 16,
+          "cases": [[6,16],[9,18],[12,20],[14,22]],
+          "touch": [[6,16],[9,18],[12,20],[16,22]],
+          "expected": [2,0],
+          "pass": true
+        },
+        {
+          "id": "M1D",
+          "L": 16,
+          "H": 19,
+          "cases": [[13,19],[14,20],[15,21],[16,22]],
+          "touch": [[13,19],[14,20],[15,21],[19,22]],
+          "expected": [3,0],
+          "pass": true
+        },
+        {
+          "id": "M2A",
+          "L": 20,
+          "H": 24,
+          "cases": [[12,25],[18,26],[20,30],[16,24]],
+          "touch": [[12,25],[18,26],[24,30],[16,24]],
+          "expected": [4,0],
+          "pass": true
+        },
+        {
+          "id": "M2B",
+          "L": 22,
+          "H": 24,
+          "cases": [[14,25],[18,26],[22,28],[20,24]],
+          "touch": [[14,25],[18,26],[24,28],[20,24]],
+          "expected": [2,0],
+          "pass": true
+        },
+        {
+          "id": "M2C",
+          "L": 24,
+          "H": 27,
+          "cases": [[24,31],[19,27],[20,30],[21,32]],
+          "touch": [[27,31],[19,27],[20,30],[21,32]],
+          "expected": [3,0],
+          "pass": true
+        },
+        {
+          "id": "M2D",
+          "L": 26,
+          "H": 30,
+          "cases": [[18,30],[22,32],[26,34],[24,38]],
+          "touch": [[18,30],[22,32],[30,34],[24,38]],
+          "expected": [4,0],
+          "pass": true
+        },
+        {
+          "id": "M3A",
+          "L": 30,
+          "H": 32,
+          "cases": [[30,40],[22,32],[24,36],[28,38]],
+          "touch": [[32,40],[22,32],[24,36],[28,38]],
+          "expected": [2,0],
+          "pass": true
+        },
+        {
+          "id": "M3B",
+          "L": 32,
+          "H": 35,
+          "cases": [[32,36],[31,35],[30,37],[29,38]],
+          "touch": [[35,36],[31,35],[30,37],[29,38]],
+          "expected": [3,0],
+          "pass": true
+        },
+        {
+          "id": "M3C",
+          "L": 34,
+          "H": 38,
+          "cases": [[26,38],[28,39],[30,40],[33,41]],
+          "touch": [[26,38],[28,39],[30,40],[38,41]],
+          "expected": [4,0],
+          "pass": false
+        },
+        {
+          "id": "M3D",
+          "L": 36,
+          "H": 38,
+          "cases": [[30,40],[31,39],[32,38],[36,37]],
+          "touch": [[30,40],[31,39],[32,38],[38,37]],
+          "expected": [2,0],
+          "pass": false
+        }
+      ]
+    },
+    {
+      "phase": "team_review",
+      "submitted": 12,
+      "passed": 11,
+      "failed": [
+        "M3C"
+      ],
+      "rows": [
+        {
+          "id": "M1A",
+          "L": 10,
+          "H": 13,
+          "cases": [[2,13],[4,17],[6,18],[10,19]],
+          "touch": [[2,13],[4,17],[6,18],[13,19]],
+          "expected": [3,0],
+          "pass": true,
+          "start_utc": "10:13:28",
+          "end_utc": "10:14:53"
+        },
+        {
+          "id": "M1B",
+          "L": 12,
+          "H": 16,
+          "cases": [[4,18],[7,17],[9,16],[12,20]],
+          "touch": [[4,18],[7,17],[9,16],[16,20]],
+          "expected": [4,0],
+          "pass": true,
+          "start_utc": "10:13:37",
+          "end_utc": "10:14:32"
+        },
+        {
+          "id": "M1C",
+          "L": 14,
+          "H": 16,
+          "cases": [[6,16],[9,18],[12,20],[14,22]],
+          "touch": [[6,16],[9,18],[12,20],[16,22]],
+          "expected": [2,0],
+          "pass": true,
+          "start_utc": "10:13:42",
+          "end_utc": "10:14:37"
+        },
+        {
+          "id": "M1D",
+          "L": 16,
+          "H": 19,
+          "cases": [[13,19],[14,20],[15,21],[16,22]],
+          "touch": [[13,19],[14,20],[15,21],[19,22]],
+          "expected": [3,0],
+          "pass": true,
+          "start_utc": "10:13:47",
+          "end_utc": "10:14:41"
+        },
+        {
+          "id": "M2A",
+          "L": 20,
+          "H": 24,
+          "cases": [[20,25],[16,24],[17,26],[18,27]],
+          "touch": [[24,25],[16,24],[17,26],[18,27]],
+          "expected": [4,0],
+          "pass": true,
+          "start_utc": "10:13:30",
+          "end_utc": "10:14:46"
+        },
+        {
+          "id": "M2B",
+          "L": 22,
+          "H": 24,
+          "cases": [[14,25],[18,26],[22,28],[20,24]],
+          "touch": [[14,25],[18,26],[24,28],[20,24]],
+          "expected": [2,0],
+          "pass": true,
+          "start_utc": "10:13:38",
+          "end_utc": "10:14:29"
+        },
+        {
+          "id": "M2C",
+          "L": 24,
+          "H": 27,
+          "cases": [[24,31],[19,27],[20,30],[21,32]],
+          "touch": [[27,31],[19,27],[20,30],[21,32]],
+          "expected": [3,0],
+          "pass": true,
+          "start_utc": "10:13:43",
+          "end_utc": "10:14:33"
+        },
+        {
+          "id": "M2D",
+          "L": 26,
+          "H": 30,
+          "cases": [[18,30],[22,32],[26,34],[24,38]],
+          "touch": [[18,30],[22,32],[30,34],[24,38]],
+          "expected": [4,0],
+          "pass": true,
+          "start_utc": "10:13:46",
+          "end_utc": "10:14:36"
+        },
+        {
+          "id": "M3A",
+          "L": 30,
+          "H": 32,
+          "cases": [[30,40],[22,32],[24,36],[28,38]],
+          "touch": [[32,40],[22,32],[24,36],[28,38]],
+          "expected": [2,0],
+          "pass": true,
+          "start_utc": "10:13:29",
+          "end_utc": "10:14:49"
+        },
+        {
+          "id": "M3B",
+          "L": 32,
+          "H": 35,
+          "cases": [[32,36],[31,35],[30,37],[29,38]],
+          "touch": [[35,36],[31,35],[30,37],[29,38]],
+          "expected": [3,0],
+          "pass": true,
+          "start_utc": "10:13:38",
+          "end_utc": "10:14:35"
+        },
+        {
+          "id": "M3C",
+          "L": 34,
+          "H": 38,
+          "cases": [[26,38],[28,39],[30,40],[33,41]],
+          "touch": [[26,38],[28,39],[30,40],[38,41]],
+          "expected": [4,0],
+          "pass": false,
+          "start_utc": "10:13:41",
+          "end_utc": "10:14:38"
+        },
+        {
+          "id": "M3D",
+          "L": 36,
+          "H": 38,
+          "cases": [[36,41],[30,38],[31,39],[32,40]],
+          "touch": [[38,41],[30,38],[31,39],[32,40]],
+          "expected": [2,0],
+          "pass": true,
+          "start_utc": "10:13:43",
+          "end_utc": "10:14:42"
+        }
+      ]
+    },
+    {
+      "phase": "single_correction",
+      "submitted": 1,
+      "passed": 1,
+      "failed": [],
+      "rows": [
+        {
+          "id": "M3C",
+          "L": 34,
+          "H": 38,
+          "cases": [[26,38],[28,39],[30,40],[34,41]],
+          "touch": [[26,38],[28,39],[30,40],[38,41]],
+          "expected": [4,0],
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "correct_fixtures_after_targeted_correction": 12
+}
